@@ -1,4 +1,4 @@
-# ZiorBox Speech V2
+# ZiorBox Speech V1
 A new version of `zbtts` is currently at work in progress.
 ## The Voices
 | Language      | Female voice  | Male voice    |
