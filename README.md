@@ -5,39 +5,44 @@ A new version of `zbtts` is currently up for consideration.
 | ------------- | ------------- | ------------- |
 | Afrikaans  | Name  | Name |
 | Albanian  | Name  | Name |
-| Arabic  | Name  | Name |
+| Amharic  | Name  | Name |
+| Arabic (Egypt)  | Name  | Name |
+| Arabic (MSA, Gulf)  | Name  | Name |
+| Arabic (MSA, World)  | Name  | Name |
+| Armenian  | Name  | Name |
 | Assamese  | Name  | Name |
+| Azerbaijani  | Name  | Name |
 | Basque  | Name  | Name |
-| Bengali (Bangla)  | Name  | Name |
+| Belarusian  | Name  | Name |
+| Bengali (Bangladesh)  | Name  | Name |
 | Bengali (India)  | Name  | Name |
-| Bodo  | Name  | Name |
 | Bosnian  | Name  | Name |
 | Bulgarian  | Name  | Name |
-| Cantonese  | Name  | Name |
+| Cantonese (China)  | Name  | Name |
+| Cantonese (Hong Kong)  | Name  | Name |
 | Catalan  | Name  | Name |
 | Croatian  | Name  | Name |
 | Czech  | Name  | Name |
 | Danish  | Name  | Name |
-| Dogri  | Name  | Name |
-| Dutch (Hollandic)  | Name  | Name |
+| Dutch (Belgium)  | Name  | Name |
+| Dutch (Netherlands)  | Name  | Name |
 | English (Australia)  | Name  | Name |
 | English (Canada)  | Name  | Name |
+| English (Great Britain)  | Name  | Name |
 | English (India)  | Name  | Name |
 | English (Ireland)  | Name  | Name |
+| English (New Zealand)  | Name  | Name |
 | English (Nigeria)  | Name  | Name |
 | English (South Africa)  | Name  | Name |
-| English (UK)  | Name  | Name |
-| English (USA)  | Name  | Name |
-| Esperanto  | Name  | Name |
+| English (United States)  | Name  | Name |
 | Estonian  | Name  | Name |
-| Filipino, Tagalog  | Name  | Name |
 | Finnish  | Name  | Name |
-| Flemish  | Name  | Name |
 | French (Belgium)  | Name  | Name |
 | French (Canada)  | Name  | Name |
 | French (France)  | Name  | Name |
 | French (Switzerland)  | Name  | Name |
-| Galician  | Name  | Name |
+| Gaelic (Irish)  | Name  | Name |
+| Georgian  | Name  | Name |
 | German  | Name  | Name |
 | Greek  | Name  | Name |
 | Gujarati  | Name  | Name |
@@ -48,43 +53,44 @@ A new version of `zbtts` is currently up for consideration.
 | Indonesian  | Name  | Name |
 | Italian  | Name  | Name |
 | Japanese  | Name  | Name |
-| Javanese  | Name  | Name |
-| Kannada | Name  | Name |
-| Kashmiri | Name  | Name |
-| Khmer | Name  | Name |
-| Konkani | Name  | Name |
+| Kannada  | Name  | Name |
+| Kazakh  | Name  | Name |
+| Konkani  | Name  | Name |
 | Korean  | Name  | Name |
+| Kurdish  | Name  | Name |
+| Kyrgyz  | Name  | Name |
 | Latvian  | Name  | Name |
 | Lithuanian  | Name  | Name |
-| Maithili  | Name  | Name |
+| Luxembourgish  | Name  | Name |
+| Macedonian  | Name  | Name |
 | Malay  | Name  | Name |
 | Malayalam  | Name  | Name |
-| Mandarin (China PRC)  | Name  | Name |
+| Maltese  | Name  | Name |
+| Mandarin (China)  | Name  | Name |
 | Mandarin (Taiwan)  | Name  | Name |
-| Manipuri  | Name  | Name |
 | Marathi  | Name  | Name |
+| Myanmar (Burmese)  | Name  | Name |
+| Māori  | Name  | Name |
 | Nepali  | Name  | Name |
-| Norwegian, Bokmål  | Name  | Name |
-| Norwegian, Nynorsk  | Name  | Name |
-| Odia  | Name  | Name |
+| Norwegian Bokmål  | Name  | Name |
+| Oriya  | Name  | Name |
+| Persian  | Name  | Name |
 | Polish  | Name  | Name |
 | Portuguese (Brazil)  | Name  | Name |
 | Portuguese (Portugal)  | Name  | Name |
 | Punjabi  | Name  | Name |
 | Romanian  | Name  | Name |
 | Russian  | Name  | Name |
-| Sanskrit  | Name  | Name |
-| Santali  | Name  | Name |
-| Serbian, Cyrillic  | Name  | Name |
-| Serbian, Latin  | Name  | Name |
+| Serbian  | Name  | Name |
 | Sindhi  | Name  | Name |
 | Sinhala  | Name  | Name |
 | Slovak  | Name  | Name |
 | Slovenian  | Name  | Name |
-| Spanish (Castilian)  | Name  | Name |
-| Spanish (Latin America)  | Name  | Name |
-| Spanish (USA)  | Name  | Name |
-| Sundanese  | Name  | Name |
+| Spanish (Argentina)  | Name  | Name |
+| Spanish (Chile)  | Name  | Name |
+| Spanish (Colombia)  | Name  | Name |
+| Spanish (Mexico)  | Name  | Name |
+| Spanish (Spain)  | Name  | Name |
 | Swahili  | Name  | Name |
 | Swedish  | Name  | Name |
 | Tamil  | Name  | Name |
@@ -94,6 +100,6 @@ A new version of `zbtts` is currently up for consideration.
 | Ukrainian  | Name  | Name |
 | Urdu (India)  | Name  | Name |
 | Urdu (Pakistan)  | Name  | Name |
-| Valencian  | Name  | Name |
+| Uzbek  | Name  | Name |
 | Vietnamese  | Name  | Name |
 | Welsh  | Name  | Name |
