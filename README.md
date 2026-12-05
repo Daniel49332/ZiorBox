@@ -99,8 +99,8 @@ A new version of `zbtts` is currently up for consideration.
 | Papiamento  | Name  | Name |
 | Persian  | Name  | Name |
 | Polish  | Name  | Name |
-| Portuguese (Accent)  | Name  | Name |
-| Portuguese (Accent)  | Name  | Name |
+| Portuguese (Brazil)  | Name  | Name |
+| Portuguese (Portugal)  | Name  | Name |
 | Punjabi  | Name  | Name |
 | Pyash   | Name  | Name |
 | Quechua  | Name  | Name |
