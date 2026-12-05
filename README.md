@@ -36,12 +36,12 @@ A new version of `zbtts` is currently up for consideration.
 | Dutch (Belgium)  | Name  | Name |
 | Dutch (Netherlands)  | Name  | Name |
 | English (Australia)  | Name  | Name |
+| English (Great Britain)  | Name  | Name |
 | English (Canada)  | Name  | Name |
 | English (India)  | Name  | Name |
 | English (Ireland)  | Name  | Name |
 | English (South Africa)  | Name  | Name |
-| English (UK)  | Name  | Name |
-| English (USA)  | Name  | Name |
+| English (United States)  | Name  | Name |
 | Esperanto   | Name  | Name |
 | Estonian  | Name  | Name |
 | Finnish  | Name  | Name |
