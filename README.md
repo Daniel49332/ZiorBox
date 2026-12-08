@@ -9,7 +9,7 @@ A new version of `zbtts` is currently up for consideration.
 | 🇪🇬 | `ar_EG-name-quality` | عربي (Arabic) | TBD | 0 | espeak |
 | 🇸🇦 | `ar_XA-name-quality` | عربي (Arabic) | TBD | 0 | espeak |
 | 🇺🇳 | `an-name-quality` | Aragonese | TBD | 0 | espeak |
-| 🇦🇲 | `hy_AM-name-quality` | հայ (Armenian) | TBD | 0 | espeak |
+| 🇦🇲 | `hy_AM-name-quality` | հայերէն (Armenian) | TBD | 0 | espeak |
 | 🇮🇳 | `as_IN-name-quality` | অসমীয়া (Assamese) | TBD | 0 | espeak |
 | 🇦🇿 | `az_AZ-name-quality` | Azərbaycan dili (Azerbaijani) | TBD | 0 | espeak |
 | 🇷🇺 | `ba_RU-name-quality` | Башҡорт (Bashkir) | TBD | 0 | espeak |
