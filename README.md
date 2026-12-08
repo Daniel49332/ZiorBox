@@ -1,5 +1,5 @@
 # ZiorBox Speech V1
-A new version of `zbtts` is currently up for consideration.
+This is a revival of the original `zbtts` project.
 ## The Voices
 |    | Key                   | Language | License | Speakers | Phonemizer |
 | -- | --------------------- | -------- | ------- | -------- | ---------- |
