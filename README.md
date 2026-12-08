@@ -114,7 +114,7 @@ A new version of `zbtts` is currently up for consideration.
 | 🇮🇳 | `sd_IN-name-quality` | سنڌي (Sindhi) | TBD | 0 | espeak |
 | 🇺🇳 | `shn-name-quality` | Shan | TBD | 0 | espeak |
 | 🇱🇰 | `si_LK-name-quality` | සිංහල (Sinhala) | TBD | 0 | espeak |
-| 🇸🇰 | `sk_SK-name-quality` | Slovák  (Slovak) | TBD | 0 | espeak |
+| 🇸🇰 | `sk_SK-name-quality` | slovenčina  (Slovak) | TBD | 0 | espeak |
 | 🇸🇮 | `sl_SI-name-quality` | slovenščina (Slovene) | TBD | 0 | espeak |
 | 🇺🇳 | `smj-name-quality` | Lule Saami | TBD | 0 | espeak |
 | 🇦🇷 | `es_AR-name-quality` | Español (Spanish) | TBD | 0 | espeak |
