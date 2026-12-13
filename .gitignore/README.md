@@ -1,4 +1,4 @@
-|    | Key                   | Language | License | Samples | Dataset | Speakers | Phonemizer |
+|    | Key                   | Language | License | Dataset | Samples | Speakers | Phonemizer |
 | -- | --------------------- | -------- | ------- | ------- | ------- | -------- | ---------- |
 | 🇿🇦 | [`af_ZA-name-quality`](https://huggingface.co/DanielBitten/zb-piper-voices/tree/main/af/af_ZA/name/quality) | Afrikaans | TBD | [Link](https://github.com/Daniel49332/ZiorBox/releases/download/1.0.0/af-ZA-Name.zip) | [Link](https://huggingface.co/DanielBitten/zb-piper-voices/tree/main/af/af_ZA/name/quality/samples/speaker_0.wav) | 1 | espeak |
 | 🇦🇱 | [`sq_AL-name-quality`](https://huggingface.co/DanielBitten/zb-piper-voices/tree/main/sq/sq_AL/name/quality) | Shqip (Albanian) | TBD | [Link](https://github.com/Daniel49332/ZiorBox/releases/download/1.0.0/sq-AL-Name.zip) | [Link](https://huggingface.co/DanielBitten/zb-piper-voices/tree/main/sq/sq_AL/name/quality/samples/speaker_0.wav) | 1 | espeak |
