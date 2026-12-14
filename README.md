@@ -31,7 +31,7 @@ This is a revival of the original `zbtts` project.
 - [ ] Burmese male voice - Thiha
 - [ ] Catalan female voice - Aina
 - [ ] Catalan female voice - Martina
-- [ ] Chichewa male voice - Code
+- [ ] Chichewa male voice - Mwayi
 - [ ] Chinese (China) female voice - Jiarong
 - [ ] Chinese (China) female voice - Haixia
 - [ ] Chinese (China) female voice - Mingli
