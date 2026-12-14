@@ -224,11 +224,12 @@ This is a revival of the original `zbtts` project.
 - [ ] Punjabi male voice - Gurnoor
 - [ ] Punjabi male voice - Vikram
 - [ ] Romanian female voice - Andreea
-- [ ] Russian female voice - Alena
-- [ ] Russian female voice - Masha
-- [ ] Russian female voice - Yeva
-- [ ] Russian male voice - Ilya
-- [ ] Russian male voice - Petr
+- [ ] Russian (Latvia) female voice - Ekaterina
+- [ ] Russian (Russia) female voice - Alena
+- [ ] Russian (Russia) female voice - Masha
+- [ ] Russian (Russia) female voice - Yeva
+- [ ] Russian (Russia) male voice - Ilya
+- [ ] Russian (Russia) male voice - Petr
 - [ ] Sámi (Northern, Norway) female voice - Sire
 - [ ] Sámi (Northern, Norway) male voice - Guhtur
 - [x] Sámi (Lule, Sweden) male voice - Mahttu
@@ -238,6 +239,12 @@ This is a revival of the original `zbtts` project.
 - [ ] Slovak female voice - Eliska
 - [ ] Slovak male voice - Tobias
 - [ ] Slovene male voice - Andrej
+- [ ] Spanish (Argentina) female voice - Lorena
+- [ ] Spanish (Argentina) male voice - Dario
+- [ ] Spanish (Chile) female voice - Karina
+- [ ] Spanish (Colombia) female voice - Catalina
+- [ ] Spanish (Colombia) female voice - Teresa
+- [ ] Spanish (Colombia) male voice - Lorenzo
 - [ ] Spanish (Mexico) female voice - Josefa
 - [ ] Spanish (Mexico) female voice - Silvina
 - [ ] Spanish (Mexico) male voice - Paco
