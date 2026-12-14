@@ -19,6 +19,7 @@ This is a revival of the original `zbtts` project.
 - [ ] Bangladeshi Bengali male voice - Ritwik
 - [ ] Indian Bengali female voice - Nandini
 - [ ] Indian Bengali male voice - Sabyasachi
+- [ ] Bosnian male voice - Davud
 - [ ] Bulgarian female voice - Nikolina
 - [ ] Bulgarian male voice - Kaloyan
 - [ ] Hong Kong Cantonese female voice - Hsiao-Yun
@@ -32,10 +33,10 @@ This is a revival of the original `zbtts` project.
 - [ ] Chinese Mandarin female voice - Jiarong
 - [ ] Chinese Mandarin female voice - Haixia
 - [ ] Chinese Mandarin female voice - Mingli
-- [ ] Chinese Mandarin male voice - Bailin
+- [ ] Chinese Mandarin male voice - Baihua
 - [ ] Chinese Mandarin male voice - Jianwen
 - [ ] Chinese Mandarin male voice - Liwei
-- [ ] Chinese Mandarin male voice - Wangwei
+- [ ] Chinese Mandarin male voice - Wanming
 - [ ] Taiwanese Mandarin female voice - Mei-Chin
 - [ ] Taiwanese Mandarin female voice - Shu-Min
 - [ ] Taiwanese Mandarin female voice - Ting-Ting
@@ -89,6 +90,8 @@ This is a revival of the original `zbtts` project.
 - [ ] Filipino female voice - Tala
 - [ ] Filipino male voice - Bayani
 - [ ] Filipino male voice - Lakan
+- [ ] Finnish female voice - Marianne
+- [ ] Finnish female voice - Tarja
 - [ ] Canadian French female voice - Camille
 - [ ] Canadian French female voice - Juliette
 - [ ] Canadian French male voice - Felix
@@ -145,6 +148,7 @@ This is a revival of the original `zbtts` project.
 - [ ] Kannada female voice - Megha
 - [ ] Kannada male voice - Manan
 - [ ] Kannada male voice - Varun
+- [ ] Khmer female voice - Bopha
 - [ ] Korean female voice - Chaewon
 - [ ] Korean female voice - Heosu
 - [ ] Korean male voice - Junho
@@ -206,6 +210,7 @@ This is a revival of the original `zbtts` project.
 - [ ] Mexican Spanish female voice - Silvina
 - [ ] Mexican Spanish male voice - Paco
 - [ ] Mexican Spanish male voice - Rafael
+- [ ] Swahili male voice - Simba
 - [ ] Swedish female voice - Elsa
 - [ ] Swedish female voice - Linnea
 - [ ] Swedish female voice - Saga
