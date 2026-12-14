@@ -4,3 +4,231 @@ This is a revival of the original `zbtts` project.
 |    | Key                   | Language | License | Dataset | Samples | Speakers | Phonemizer |
 | -- | --------------------- | -------- | ------- | ------- | ------- | -------- | ---------- |
 | 🇸🇪 | [`smj_SE-mahttu-medium`](https://huggingface.co/DanielBitten/zb-piper-voices/tree/main/smj/smj_SE/mahttu/medium) | julevsámegiella (Lule Saami) | CC BY-NC 4.0 | [Link](https://github.com/Daniel49332/ZiorBox/releases/download/1.0.0/smj-SE-Mahttu.zip) | [Link](https://huggingface.co/DanielBitten/zb-piper-voices/blob/main/smj/smj_SE/mahttu/medium/samples/speaker_0.wav) | 1 | espeak |
+
+# Voice task list
+- [ ] Afrikaans female voice - Name
+- [ ] Amharic female voice - Name
+- [ ] Amharic male voice - Name
+- [ ] Egyptian Arabic female voice - Name
+- [ ] Gulf Arabic male voice - Name
+- [ ] Saudi Arabic female voice - Name
+- [ ] Saudi Arabic female voice - Name
+- [ ] Saudi Arabic male voice - Name
+- [ ] Saudi Arabic male voice - Name
+- [ ] Basque female voice - Name
+- [ ] Bangladeshi Bengali male voice - Name
+- [ ] Indian Bengali female voice - Name
+- [ ] Indian Bengali male voice - Name
+- [ ] Bulgarian female voice - Name
+- [ ] Bulgarian male voice - Name
+- [ ] Hong Kong Cantonese female voice - Name
+- [ ] Hong Kong Cantonese female voice - Name
+- [ ] Hong Kong Cantonese female voice - Name
+- [ ] Hong Kong Cantonese male voice - Name
+- [ ] Hong Kong Cantonese male voice - Name
+- [ ] Hong Kong Cantonese male voice - Name
+- [ ] Catalan female voice - Name
+- [ ] Catalan female voice - Name
+- [ ] Chinese Mandarin female voice - Name
+- [ ] Chinese Mandarin female voice - Name
+- [ ] Chinese Mandarin female voice - Name
+- [ ] Chinese Mandarin male voice - Name
+- [ ] Chinese Mandarin male voice - Name
+- [ ] Chinese Mandarin male voice - Name
+- [ ] Chinese Mandarin male voice - Name
+- [ ] Taiwanese Mandarin female voice - Name
+- [ ] Taiwanese Mandarin female voice - Name
+- [ ] Taiwanese Mandarin female voice - Name
+- [ ] Taiwanese Mandarin male voice - Name
+- [ ] Taiwanese Mandarin male voice - Name
+- [ ] Croatian female voice - Name
+- [ ] Croatian male voice - Name
+- [ ] Croatian male voice - Name
+- [ ] Czech female voice - Name
+- [ ] Danish female voice - Name
+- [ ] Danish female voice - Name
+- [ ] Danish female voice - Name
+- [ ] Danish male voice - Name
+- [ ] Flemish Dutch female voice - Name
+- [ ] Flemish Dutch male voice - Name
+- [ ] Hollandic Dutch female voice - Name
+- [ ] Hollandic Dutch female voice - Name
+- [ ] Hollandic Dutch female voice - Name
+- [ ] Hollandic Dutch male voice - Name
+- [ ] Hollandic Dutch male voice - Name
+- [ ] American English female voice - Name
+- [ ] American English female voice - Name
+- [ ] American English female voice - Name
+- [ ] American English female voice - Name
+- [ ] American English male voice - Name
+- [ ] American English male voice - Name
+- [ ] American English male voice - Name
+- [ ] Australian English female voice - Name
+- [ ] Australian English female voice - Name
+- [ ] Australian English male voice - Name
+- [ ] Australian English male voice - Name
+- [ ] British English female voice - Name
+- [ ] British English female voice - Name
+- [ ] British English female voice - Name
+- [ ] British English male voice - Name
+- [ ] British English male voice - Name
+- [ ] British English male voice - Name
+- [ ] Canadian English female voice - Name
+- [ ] Canadian English female voice - Name
+- [ ] Indian English female voice - Name
+- [ ] Indian English female voice - Name
+- [ ] Indian English male voice - Name
+- [ ] Indian English male voice - Name
+- [ ] Irish English male voice - Name
+- [ ] Estonian male voice - Name
+- [ ] Filipino female voice - Name
+- [ ] Filipino female voice - Name
+- [ ] Filipino male voice - Name
+- [ ] Filipino male voice - Name
+- [ ] Canadian French female voice - Name
+- [ ] Canadian French female voice - Name
+- [ ] Canadian French male voice - Name
+- [ ] Canadian French male voice - Name
+- [ ] European French female voice - Name
+- [ ] European French female voice - Name
+- [ ] European French female voice - Name
+- [ ] European French male voice - Name
+- [ ] European French male voice - Name
+- [ ] Swiss French male voice - Name
+- [ ] Galician female voice - Name
+- [ ] Austrian German male voice - Name
+- [ ] European German female voice - Name
+- [ ] European German female voice - Name
+- [ ] European German female voice - Name
+- [ ] European German male voice - Name
+- [ ] European German male voice - Name
+- [ ] European German male voice - Name
+- [ ] Swiss German male voice - Name
+- [ ] Greek female voice - Name
+- [ ] Greek male voice - Name
+- [ ] Gujarati female voice - Name
+- [ ] Gujarati female voice - Name
+- [ ] Gujarati male voice - Name
+- [ ] Gujarati male voice - Name
+- [ ] Hebrew female voice - Name
+- [ ] Hebrew female voice - Name
+- [ ] Hebrew male voice - Name
+- [ ] Hebrew male voice - Name
+- [ ] Hindi female voice - Name
+- [ ] Hindi female voice - Name
+- [ ] Hindi female voice - Name
+- [ ] Hindi male voice - Name
+- [ ] Hindi male voice - Name
+- [ ] Hindi male voice - Name
+- [ ] Hungarian female voice - Name
+- [ ] Hungarian male voice - Name
+- [ ] Icelandic female voice - Name
+- [ ] Indonesian female voice - Name
+- [ ] Indonesian female voice - Name
+- [ ] Indonesian female voice - Name
+- [ ] Indonesian male voice - Name
+- [ ] Indonesian male voice - Name
+- [ ] Italian female voice - Name
+- [ ] Italian female voice - Name
+- [ ] Italian male voice - Name
+- [ ] Italian male voice - Name
+- [ ] Japanese female voice - Name
+- [ ] Japanese female voice - Name
+- [ ] Japanese male voice - Name
+- [ ] Japanese male voice - Name
+- [ ] Kannada female voice - Name
+- [ ] Kannada female voice - Name
+- [ ] Kannada male voice - Name
+- [ ] Kannada male voice - Name
+- [ ] Korean female voice - Name
+- [ ] Korean female voice - Name
+- [ ] Korean male voice - Name
+- [ ] Korean male voice - Name
+- [ ] Latvian male voice - Name
+- [ ] Malay female voice - Name
+- [ ] Malay female voice - Name
+- [ ] Malay male voice - Name
+- [ ] Malay male voice - Name
+- [ ] Malay male voice - Name
+- [ ] Malayalam female voice - Name
+- [ ] Malayalam female voice - Name
+- [ ] Malayalam male voice - Name
+- [ ] Malayalam male voice - Name
+- [ ] Marathi female voice - Name
+- [ ] Marathi female voice - Name
+- [ ] Marathi male voice - Name
+- [ ] Nepali female voice - Name
+- [ ] Norwegian female voice - Name
+- [ ] Norwegian female voice - Name
+- [ ] Norwegian female voice - Name
+- [ ] Norwegian male voice - Name
+- [ ] Norwegian male voice - Name
+- [ ] Polish female voice - Name
+- [ ] Polish female voice - Name
+- [ ] Polish female voice - Name
+- [ ] Polish male voice - Name
+- [ ] Polish male voice - Name
+- [ ] Brazilian Portuguese female voice - Name
+- [ ] Brazilian Portuguese female voice - Name
+- [ ] Brazilian Portuguese male voice - Name
+- [ ] European Portuguese female voice - Name
+- [ ] European Portuguese female voice - Name
+- [ ] European Portuguese female voice - Name
+- [ ] European Portuguese female voice - Name
+- [ ] Punjabi female voice - Name
+- [ ] Punjabi female voice - Name
+- [ ] Punjabi male voice - Name
+- [ ] Punjabi male voice - Name
+- [ ] Romanian female voice - Name
+- [ ] Russian female voice - Name
+- [ ] Russian female voice - Name
+- [ ] Russian female voice - Name
+- [ ] Russian male voice - Name
+- [ ] Russian male voice - Name
+- [x] Lule Saami male voice - Mahttu
+- [ ] Serbian female voice - Name
+- [ ] Sinhala female voice - Name
+- [ ] Slovak female voice - Name
+- [ ] Slovak male voice - Name
+- [ ] Slovene male voice - Name
+- [ ] Castilian Spanish female voice - Name
+- [ ] Castilian Spanish female voice - Name
+- [ ] Castilian Spanish female voice - Name
+- [ ] Castilian Spanish male voice - Name
+- [ ] Castilian Spanish male voice - Name
+- [ ] Mexican Spanish female voice - Name
+- [ ] Mexican Spanish female voice - Name
+- [ ] Mexican Spanish male voice - Name
+- [ ] Mexican Spanish male voice - Name
+- [ ] Swedish female voice - Name
+- [ ] Swedish female voice - Name
+- [ ] Swedish female voice - Name
+- [ ] Swedish male voice - Name
+- [ ] Swedish male voice - Name
+- [ ] Indian Tamil female voice - Name
+- [ ] Indian Tamil female voice - Name
+- [ ] Indian Tamil male voice - Name
+- [ ] Indian Tamil male voice - Name
+- [ ] Indian Tamil male voice - Name
+- [ ] Telugu female voice - Name
+- [ ] Telugu female voice - Name
+- [ ] Telugu male voice - Name
+- [ ] Telugu male voice - Name
+- [ ] Thai female voice - Name
+- [ ] Thai female voice - Name
+- [ ] Thai male voice - Name
+- [ ] Thai male voice - Name
+- [ ] Turkish female voice - Name
+- [ ] Turkish female voice - Name
+- [ ] Turkish female voice - Name
+- [ ] Turkish male voice - Name
+- [ ] Turkish male voice - Name
+- [ ] Ukrainian female voice - Name
+- [ ] Indian Urdu female voice - Name
+- [ ] Indian Urdu male voice - Name
+- [ ] Vietnamese female voice - Name
+- [ ] Vietnamese female voice - Name
+- [ ] Vietnamese female voice - Name
+- [ ] Vietnamese male voice - Name
+- [ ] Vietnamese male voice - Name
+- [ ] Vietnamese male voice - Name
