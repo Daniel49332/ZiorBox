@@ -6,232 +6,236 @@ This is a revival of the original `zbtts` project.
 | 🇸🇪 | [`smj_SE-mahttu-medium`](https://huggingface.co/DanielBitten/zb-piper-voices/tree/main/smj/smj_SE/mahttu/medium) | julevsámegiella (Lule Saami) | CC BY-NC 4.0 | [Link](https://github.com/Daniel49332/ZiorBox/releases/download/1.0.0/smj-SE-Mahttu.zip) | [Link](https://huggingface.co/DanielBitten/zb-piper-voices/blob/main/smj/smj_SE/mahttu/medium/samples/speaker_0.wav) | 1 | espeak |
 
 # Voice task list
-- [ ] Afrikaans female voice - Name
-- [ ] Amharic female voice - Name
-- [ ] Amharic male voice - Name
-- [ ] Egyptian Arabic female voice - Name
-- [ ] Gulf Arabic male voice - Name
-- [ ] Saudi Arabic female voice - Name
-- [ ] Saudi Arabic female voice - Name
-- [ ] Saudi Arabic male voice - Name
-- [ ] Saudi Arabic male voice - Name
-- [ ] Basque female voice - Name
-- [ ] Bangladeshi Bengali male voice - Name
-- [ ] Indian Bengali female voice - Name
-- [ ] Indian Bengali male voice - Name
-- [ ] Bulgarian female voice - Name
-- [ ] Bulgarian male voice - Name
-- [ ] Hong Kong Cantonese female voice - Name
-- [ ] Hong Kong Cantonese female voice - Name
-- [ ] Hong Kong Cantonese female voice - Name
-- [ ] Hong Kong Cantonese male voice - Name
-- [ ] Hong Kong Cantonese male voice - Name
-- [ ] Hong Kong Cantonese male voice - Name
-- [ ] Catalan female voice - Name
-- [ ] Catalan female voice - Name
-- [ ] Chinese Mandarin female voice - Name
-- [ ] Chinese Mandarin female voice - Name
-- [ ] Chinese Mandarin female voice - Name
-- [ ] Chinese Mandarin male voice - Name
-- [ ] Chinese Mandarin male voice - Name
-- [ ] Chinese Mandarin male voice - Name
-- [ ] Chinese Mandarin male voice - Name
-- [ ] Taiwanese Mandarin female voice - Name
-- [ ] Taiwanese Mandarin female voice - Name
-- [ ] Taiwanese Mandarin female voice - Name
-- [ ] Taiwanese Mandarin male voice - Name
-- [ ] Taiwanese Mandarin male voice - Name
-- [ ] Croatian female voice - Name
-- [ ] Croatian male voice - Name
-- [ ] Croatian male voice - Name
-- [ ] Czech female voice - Name
-- [ ] Danish female voice - Name
-- [ ] Danish female voice - Name
-- [ ] Danish female voice - Name
-- [ ] Danish male voice - Name
-- [ ] Flemish Dutch female voice - Name
-- [ ] Flemish Dutch male voice - Name
-- [ ] Hollandic Dutch female voice - Name
-- [ ] Hollandic Dutch female voice - Name
-- [ ] Hollandic Dutch female voice - Name
-- [ ] Hollandic Dutch male voice - Name
-- [ ] Hollandic Dutch male voice - Name
-- [ ] American English female voice - Name
-- [ ] American English female voice - Name
-- [ ] American English female voice - Name
-- [ ] American English female voice - Name
-- [ ] American English female voice - Name
-- [ ] American English male voice - Name
-- [ ] American English male voice - Name
-- [ ] American English male voice - Name
-- [ ] American English male voice - Name
-- [ ] American English male voice - Name
-- [ ] Australian English female voice - Name
-- [ ] Australian English female voice - Name
-- [ ] Australian English male voice - Name
-- [ ] Australian English male voice - Name
-- [ ] British English female voice - Name
-- [ ] British English female voice - Name
-- [ ] British English female voice - Name
-- [ ] British English male voice - Name
-- [ ] British English male voice - Name
-- [ ] British English male voice - Name
-- [ ] Canadian English female voice - Name
-- [ ] Canadian English female voice - Name
-- [ ] Indian English female voice - Name
-- [ ] Indian English female voice - Name
-- [ ] Indian English male voice - Name
-- [ ] Indian English male voice - Name
-- [ ] Irish English male voice - Name
-- [ ] Estonian male voice - Name
-- [ ] Filipino female voice - Name
-- [ ] Filipino female voice - Name
-- [ ] Filipino male voice - Name
-- [ ] Filipino male voice - Name
-- [ ] Canadian French female voice - Name
-- [ ] Canadian French female voice - Name
-- [ ] Canadian French male voice - Name
-- [ ] Canadian French male voice - Name
-- [ ] European French female voice - Name
-- [ ] European French female voice - Name
-- [ ] European French female voice - Name
-- [ ] European French male voice - Name
-- [ ] European French male voice - Name
-- [ ] Swiss French male voice - Name
-- [ ] Galician female voice - Name
-- [ ] Austrian German male voice - Name
-- [ ] European German female voice - Name
-- [ ] European German female voice - Name
-- [ ] European German female voice - Name
-- [ ] European German male voice - Name
-- [ ] European German male voice - Name
-- [ ] European German male voice - Name
-- [ ] Swiss German male voice - Name
-- [ ] Greek female voice - Name
-- [ ] Greek male voice - Name
-- [ ] Gujarati female voice - Name
-- [ ] Gujarati female voice - Name
-- [ ] Gujarati male voice - Name
-- [ ] Gujarati male voice - Name
-- [ ] Hebrew female voice - Name
-- [ ] Hebrew female voice - Name
-- [ ] Hebrew male voice - Name
-- [ ] Hebrew male voice - Name
-- [ ] Hindi female voice - Name
-- [ ] Hindi female voice - Name
-- [ ] Hindi female voice - Name
-- [ ] Hindi male voice - Name
-- [ ] Hindi male voice - Name
-- [ ] Hindi male voice - Name
-- [ ] Hungarian female voice - Name
-- [ ] Hungarian male voice - Name
-- [ ] Icelandic female voice - Name
-- [ ] Indonesian female voice - Name
-- [ ] Indonesian female voice - Name
-- [ ] Indonesian female voice - Name
-- [ ] Indonesian male voice - Name
-- [ ] Indonesian male voice - Name
-- [ ] Italian female voice - Name
-- [ ] Italian female voice - Name
-- [ ] Italian male voice - Name
-- [ ] Italian male voice - Name
-- [ ] Japanese female voice - Name
-- [ ] Japanese female voice - Name
-- [ ] Japanese male voice - Name
-- [ ] Japanese male voice - Name
-- [ ] Kannada female voice - Name
-- [ ] Kannada female voice - Name
-- [ ] Kannada male voice - Name
-- [ ] Kannada male voice - Name
-- [ ] Korean female voice - Name
-- [ ] Korean female voice - Name
-- [ ] Korean male voice - Name
-- [ ] Korean male voice - Name
-- [ ] Latvian male voice - Name
-- [ ] Malay female voice - Name
-- [ ] Malay female voice - Name
-- [ ] Malay male voice - Name
-- [ ] Malay male voice - Name
-- [ ] Malay male voice - Name
-- [ ] Malayalam female voice - Name
-- [ ] Malayalam female voice - Name
-- [ ] Malayalam male voice - Name
-- [ ] Malayalam male voice - Name
-- [ ] Marathi female voice - Name
-- [ ] Marathi female voice - Name
-- [ ] Marathi male voice - Name
-- [ ] Nepali female voice - Name
-- [ ] Norwegian female voice - Name
-- [ ] Norwegian female voice - Name
-- [ ] Norwegian female voice - Name
-- [ ] Norwegian male voice - Name
-- [ ] Norwegian male voice - Name
-- [ ] Polish female voice - Name
-- [ ] Polish female voice - Name
-- [ ] Polish female voice - Name
-- [ ] Polish male voice - Name
-- [ ] Polish male voice - Name
-- [ ] Brazilian Portuguese female voice - Name
-- [ ] Brazilian Portuguese female voice - Name
-- [ ] Brazilian Portuguese male voice - Name
-- [ ] European Portuguese female voice - Name
-- [ ] European Portuguese female voice - Name
-- [ ] European Portuguese female voice - Name
-- [ ] European Portuguese female voice - Name
-- [ ] Punjabi female voice - Name
-- [ ] Punjabi female voice - Name
-- [ ] Punjabi male voice - Name
-- [ ] Punjabi male voice - Name
-- [ ] Romanian female voice - Name
-- [ ] Russian female voice - Name
-- [ ] Russian female voice - Name
-- [ ] Russian female voice - Name
-- [ ] Russian male voice - Name
-- [ ] Russian male voice - Name
+- [ ] Afrikaans female voice - Sonya
+- [ ] Amharic female voice - Genet
+- [ ] Amharic male voice - Mulugeta
+- [ ] Egyptian Arabic female voice - Sana
+- [ ] Gulf Arabic male voice - Ismael
+- [ ] Saudi Arabic female voice - Aisha
+- [ ] Saudi Arabic female voice - Mouna
+- [ ] Saudi Arabic male voice - Ahmad
+- [ ] Saudi Arabic male voice - Jamal
+- [ ] Basque female voice - Irati
+- [ ] Bangladeshi Bengali male voice - Ritwik
+- [ ] Indian Bengali female voice - Nandini
+- [ ] Indian Bengali male voice - Sabyasachi
+- [ ] Bulgarian female voice - Nikolina
+- [ ] Bulgarian male voice - Kaloyan
+- [ ] Hong Kong Cantonese female voice - Hsiao-Yun
+- [ ] Hong Kong Cantonese female voice - Lien-Hua
+- [ ] Hong Kong Cantonese female voice - Min-Hua
+- [ ] Hong Kong Cantonese male voice - Chi-Yu
+- [ ] Hong Kong Cantonese male voice - Chun-Han
+- [ ] Hong Kong Cantonese male voice - Yu-Lun
+- [ ] Catalan female voice - Aina
+- [ ] Catalan female voice - Martina
+- [ ] Chinese Mandarin female voice - Jiarong
+- [ ] Chinese Mandarin female voice - Haixia
+- [ ] Chinese Mandarin female voice - Mingli
+- [ ] Chinese Mandarin male voice - Bailin
+- [ ] Chinese Mandarin male voice - Jianwen
+- [ ] Chinese Mandarin male voice - Liwei
+- [ ] Chinese Mandarin male voice - Wangwei
+- [ ] Taiwanese Mandarin female voice - Mei-Chin
+- [ ] Taiwanese Mandarin female voice - Shu-Min
+- [ ] Taiwanese Mandarin female voice - Ting-Ting
+- [ ] Taiwanese Mandarin male voice - Kuo-Wei
+- [ ] Taiwanese Mandarin male voice - Yao-Yu
+- [ ] Croatian female voice - Lucija
+- [ ] Croatian male voice - Jakov
+- [ ] Croatian male voice - Petar
+- [ ] Czech female voice - Silvia
+- [ ] Czech male voice - Vojtech
+- [ ] Danish female voice - Dorthe
+- [ ] Danish female voice - Liva
+- [ ] Danish female voice - Marie
+- [ ] Danish male voice - Henning
+- [ ] Flemish Dutch female voice - Elke
+- [ ] Flemish Dutch male voice - Lieven
+- [ ] Hollandic Dutch female voice - Eva
+- [ ] Hollandic Dutch female voice - Lotte
+- [ ] Hollandic Dutch female voice - Verona
+- [ ] Hollandic Dutch male voice - Lars
+- [ ] Hollandic Dutch male voice - Marc
+- [ ] American English female voice - Audrey
+- [ ] American English female voice - Evelyn
+- [ ] American English female voice - Jasmine
+- [ ] American English female voice - Madison
+- [ ] American English female voice - Vanessa
+- [ ] American English male voice - Carter
+- [ ] American English male voice - Liam
+- [ ] American English male voice - Mark
+- [ ] American English male voice - Paul
+- [ ] American English male voice - Zachary
+- [ ] Australian English female voice - Ashleigh
+- [ ] Australian English female voice - Zoe
+- [ ] Australian English male voice - Daniel
+- [ ] Australian English male voice - Luke
+- [ ] British English female voice - Hannah
+- [ ] British English female voice - Layla
+- [ ] British English female voice - Scarlett
+- [ ] British English male voice - Ali
+- [ ] British English male voice - Charlie
+- [ ] British English male voice - Oliver
+- [ ] Canadian English female voice - Jessica
+- [ ] Canadian English female voice - Leah
+- [ ] Indian English female voice - Anushri
+- [ ] Indian English female voice - Diya
+- [ ] Indian English male voice - Satya
+- [ ] Indian English male voice - Sundar
+- [ ] Irish English male voice - Henry
+- [ ] Estonian male voice - Indrek
+- [ ] Filipino female voice - Ligaya
+- [ ] Filipino female voice - Tala
+- [ ] Filipino male voice - Bayani
+- [ ] Filipino male voice - Lakan
+- [ ] Canadian French female voice - Camille
+- [ ] Canadian French female voice - Juliette
+- [ ] Canadian French male voice - Felix
+- [ ] Canadian French male voice - Jacques
+- [ ] European French female voice - Brigitte
+- [ ] European French female voice - Emilie
+- [ ] European French female voice - Lina
+- [ ] European French male voice - Marcel
+- [ ] European French male voice - Simon
+- [ ] Swiss French male voice - Pierre
+- [ ] Galician female voice - Xoana
+- [ ] Austrian German male voice - Helmut
+- [ ] European German female voice - Angelika
+- [ ] European German female voice - Karolina
+- [ ] European German female voice - Nina
+- [ ] European German male voice - Albert
+- [ ] European German male voice - Oskar
+- [ ] European German male voice - Sebastian
+- [ ] Swiss German male voice - Dieter
+- [ ] Greek female voice - Thalia
+- [ ] Greek male voice - Giorgos
+- [ ] Gujarati female voice - Hiral
+- [ ] Gujarati female voice - Priyanshi
+- [ ] Gujarati male voice - Kiaan
+- [ ] Gujarati male voice - Shaurya
+- [ ] Hebrew female voice - Avigail
+- [ ] Hebrew female voice - Shira
+- [ ] Hebrew male voice - Binyamin
+- [ ] Hebrew male voice - Doron
+- [ ] Hebrew male voice - Elijah
+- [ ] Hindi female voice - Jaya
+- [ ] Hindi female voice - Lakshmi
+- [ ] Hindi female voice - Sneha
+- [ ] Hindi male voice - Aadhav
+- [ ] Hindi male voice - Arnav
+- [ ] Hindi male voice - Rudra
+- [ ] Hungarian female voice - Tunde
+- [ ] Hungarian male voice - Ishtevan
+- [ ] Icelandic female voice - Helga
+- [ ] Indonesian female voice - Annisa
+- [ ] Indonesian female voice - Indah
+- [ ] Indonesian female voice - Putri
+- [ ] Indonesian male voice - Bayu
+- [ ] Indonesian male voice - Budi
+- [ ] Italian female voice - Stella
+- [ ] Italian female voice - Valentina
+- [ ] Italian male voice - Alessandro
+- [ ] Italian male voice - Luca
+- [ ] Japanese female voice - Koharu
+- [ ] Japanese female voice - Miho
+- [ ] Japanese male voice - Eichi
+- [ ] Japanese male voice - Haruto
+- [ ] Kannada female voice - Kavya
+- [ ] Kannada female voice - Megha
+- [ ] Kannada male voice - Manan
+- [ ] Kannada male voice - Varun
+- [ ] Korean female voice - Chaewon
+- [ ] Korean female voice - Heosu
+- [ ] Korean male voice - Junho
+- [ ] Korean male voice - Seonghun
+- [ ] Latvian male voice - Juris
+- [ ] Lithuanian male voice - Nojus
+- [ ] Malay female voice - Fatimah
+- [ ] Malay female voice - Khadijah
+- [ ] Malay male voice - Farhan
+- [ ] Malay male voice - Hakim
+- [ ] Malay male voice - Zikri
+- [ ] Malayalam female voice - Jini
+- [ ] Malayalam female voice - Thulasi
+- [ ] Malayalam male voice - Appu
+- [ ] Malayalam male voice - Kuttappan
+- [ ] Marathi female voice - Aishwarya
+- [ ] Marathi female voice - Vaishnavi
+- [ ] Marathi male voice - Reyansh
+- [ ] Nepali female voice - Kamala
+- [ ] Norwegian female voice - Malena
+- [ ] Norwegian female voice - Nora
+- [ ] Norwegian female voice - Thea
+- [ ] Norwegian male voice - Aksel
+- [ ] Norwegian male voice - Jacob
+- [ ] Polish female voice - Amelia
+- [ ] Polish female voice - Karol
+- [ ] Polish female voice - Klaudia
+- [ ] Polish male voice - Stanislaw
+- [ ] Polish male voice - Tomasz
+- [ ] Brazilian Portuguese female voice - Alice
+- [ ] Brazilian Portuguese female voice - Claudia
+- [ ] Brazilian Portuguese male voice - Joao
+- [ ] European Portuguese female voice - Beatriz
+- [ ] European Portuguese female voice - Carolina
+- [ ] European Portuguese male voice - Francisco
+- [ ] European Portuguese male voice - Lucas
+- [ ] Punjabi female voice - Japnoor
+- [ ] Punjabi female voice - Sehej
+- [ ] Punjabi male voice - Gurnoor
+- [ ] Punjabi male voice - Vikram
+- [ ] Romanian female voice - Andreea
+- [ ] Russian female voice - Alena
+- [ ] Russian female voice - Masha
+- [ ] Russian female voice - Yeva
+- [ ] Russian male voice - Ilya
+- [ ] Russian male voice - Petr
 - [x] Lule Saami male voice - Mahttu
-- [ ] Serbian female voice - Name
-- [ ] Sinhala female voice - Name
-- [ ] Slovak female voice - Name
-- [ ] Slovak male voice - Name
-- [ ] Slovene male voice - Name
-- [ ] Castilian Spanish female voice - Name
-- [ ] Castilian Spanish female voice - Name
-- [ ] Castilian Spanish female voice - Name
-- [ ] Castilian Spanish male voice - Name
-- [ ] Castilian Spanish male voice - Name
-- [ ] Mexican Spanish female voice - Name
-- [ ] Mexican Spanish female voice - Name
-- [ ] Mexican Spanish male voice - Name
-- [ ] Mexican Spanish male voice - Name
-- [ ] Swedish female voice - Name
-- [ ] Swedish female voice - Name
-- [ ] Swedish female voice - Name
-- [ ] Swedish male voice - Name
-- [ ] Swedish male voice - Name
-- [ ] Indian Tamil female voice - Name
-- [ ] Indian Tamil female voice - Name
-- [ ] Indian Tamil male voice - Name
-- [ ] Indian Tamil male voice - Name
-- [ ] Indian Tamil male voice - Name
-- [ ] Telugu female voice - Name
-- [ ] Telugu female voice - Name
-- [ ] Telugu male voice - Name
-- [ ] Telugu male voice - Name
-- [ ] Thai female voice - Name
-- [ ] Thai female voice - Name
-- [ ] Thai male voice - Name
-- [ ] Thai male voice - Name
-- [ ] Turkish female voice - Name
-- [ ] Turkish female voice - Name
-- [ ] Turkish female voice - Name
-- [ ] Turkish male voice - Name
-- [ ] Turkish male voice - Name
-- [ ] Ukrainian female voice - Name
-- [ ] Indian Urdu female voice - Name
-- [ ] Indian Urdu male voice - Name
-- [ ] Vietnamese female voice - Name
-- [ ] Vietnamese female voice - Name
-- [ ] Vietnamese female voice - Name
-- [ ] Vietnamese male voice - Name
-- [ ] Vietnamese male voice - Name
-- [ ] Vietnamese male voice - Name
+- [ ] Serbian female voice - Aleksandra
+- [ ] Sinhala female voice - Myra
+- [ ] Slovak female voice - Eliska
+- [ ] Slovak male voice - Tobias
+- [ ] Slovene male voice - Andrej
+- [ ] Castilian Spanish female voice - Graciela
+- [ ] Castilian Spanish female voice - Ines
+- [ ] Castilian Spanish female voice - Rosalinda
+- [ ] Castilian Spanish male voice - Javier
+- [ ] Castilian Spanish male voice - Juan
+- [ ] Mexican Spanish female voice - Josefa
+- [ ] Mexican Spanish female voice - Silvina
+- [ ] Mexican Spanish male voice - Paco
+- [ ] Mexican Spanish male voice - Rafael
+- [ ] Swedish female voice - Elsa
+- [ ] Swedish female voice - Linnea
+- [ ] Swedish female voice - Saga
+- [ ] Swedish male voice - Johan
+- [ ] Swedish male voice - Nils
+- [ ] Indian Tamil female voice - Abirami
+- [ ] Indian Tamil female voice - Yazhini
+- [ ] Indian Tamil male voice - Iniyan
+- [ ] Indian Tamil male voice - Kavin
+- [ ] Indian Tamil male voice - Mithran
+- [ ] Telugu female voice - Saanvi
+- [ ] Telugu female voice - Vennela
+- [ ] Telugu male voice - Advait
+- [ ] Telugu male voice - Manohar
+- [ ] Thai female voice - Fahsah
+- [ ] Thai female voice - Mali
+- [ ] Thai male voice - Arthit
+- [ ] Thai male voice - Somchai
+- [ ] Turkish female voice - Elif
+- [ ] Turkish female voice - Miray
+- [ ] Turkish female voice - Yagmur
+- [ ] Turkish male voice - Enes
+- [ ] Turkish male voice - Mehmet
+- [ ] Ukrainian female voice - Vladislava
+- [ ] Indian Urdu female voice - Shagufta
+- [ ] Indian Urdu male voice - Hamza
+- [ ] Pakistani Urdu female voice - Yasmeen
+- [ ] Vietnamese female voice - Bich
+- [ ] Vietnamese female voice - Huyen
+- [ ] Vietnamese female voice - Linh
+- [ ] Vietnamese male voice - Danh
+- [ ] Vietnamese male voice - Phuong
+- [ ] Vietnamese male voice - Viet
