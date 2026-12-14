@@ -235,6 +235,7 @@ This is a revival of the original `zbtts` project.
 - [x] Sámi (Lule, Sweden) male voice - Mahttu
 - [ ] Serbian female voice - Aleksandra
 - [ ] Shona female voice - Tapuwa
+- [ ] Sindhi male voice - Salil
 - [ ] Sinhala female voice - Myra
 - [ ] Slovak female voice - Eliska
 - [ ] Slovak male voice - Tobias
