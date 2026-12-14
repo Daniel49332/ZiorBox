@@ -201,12 +201,14 @@ This is a revival of the original `zbtts` project.
 - [ ] Marathi female voice - Aishwarya
 - [ ] Marathi female voice - Vaishnavi
 - [ ] Marathi male voice - Reyansh
+- [ ] Mongolian male voice - Chingis
 - [ ] Nepali female voice - Kamala
 - [ ] Norwegian female voice - Malena
 - [ ] Norwegian female voice - Nora
 - [ ] Norwegian female voice - Thea
 - [ ] Norwegian male voice - Aksel
 - [ ] Norwegian male voice - Jacob
+- [ ] Odia male voice - Kamal
 - [ ] Polish female voice - Amelia
 - [ ] Polish female voice - Karol
 - [ ] Polish female voice - Klaudia
