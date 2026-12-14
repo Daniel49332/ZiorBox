@@ -60,6 +60,9 @@ This is a revival of the original `zbtts` project.
 - [ ] American English female voice - Name
 - [ ] American English female voice - Name
 - [ ] American English female voice - Name
+- [ ] American English female voice - Name
+- [ ] American English male voice - Name
+- [ ] American English male voice - Name
 - [ ] American English male voice - Name
 - [ ] American English male voice - Name
 - [ ] American English male voice - Name
