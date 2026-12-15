@@ -12,11 +12,29 @@ This is a revival of the original `zbtts` project.
 - [ ] Afrikaans female voice - Sonya
 - [ ] Amharic female voice - Genet
 - [ ] Amharic male voice - Mulugeta
+- [ ] Arabic (Algeria) female voice - Amina
+- [ ] Arabic (Bahrain) male voice - Ibrahim
 - [ ] Arabic (Egypt) female voice - Sana
+- [ ] Arabic (Egypt) male voice - Yusuf
+- [ ] Arabic (Iraq) female voice - Amal
+- [ ] Arabic (Jordan) male voice - Omar
+- [ ] Arabic (Kuwait) female voice - Farah
+- [ ] Arabic (Lebanon) male voice - Bilal
+- [ ] Arabic (Libya) female voice - Maryam
+- [ ] Arabic (Morocco) male voice - Malik
+- [ ] Arabic (Oman) female voice - Zeinab
+- [ ] Arabic (Palestine) male voice - Abbas
+- [ ] Arabic (Qatar) female voice - Ayla
 - [ ] Arabic (Saudi Arabia) female voice - Aisha
 - [ ] Arabic (Saudi Arabia) female voice - Mouna
+- [ ] Arabic (Saudi Arabia) female voice - Salma
 - [ ] Arabic (Saudi Arabia) male voice - Ahmad
+- [ ] Arabic (Saudi Arabia) male voice - Hazem
 - [ ] Arabic (Saudi Arabia) male voice - Jamal
+- [ ] Arabic (Sudan) male voice - Tariq
+- [ ] Arabic (Syria) female voice - Laila
+- [ ] Arabic (Tunisia) male voice - Khalid
+- [ ] Arabic (U.A.E.) female voice - Noora
 - [ ] Arabic (U.A.E.) male voice - Ismael
 - [ ] Armenian female voice - Lusine
 - [ ] Armenian male voice - Tigran
@@ -40,19 +58,26 @@ This is a revival of the original `zbtts` project.
 - [ ] Chinese (China) female voice - Jiarong
 - [ ] Chinese (China) female voice - Haixia
 - [ ] Chinese (China) female voice - Mingli
+- [ ] Chinese (China) female voice - Xiaolei
 - [ ] Chinese (China) male voice - Baihua
+- [ ] Chinese (China) male voice - Daming
 - [ ] Chinese (China) male voice - Jianwen
 - [ ] Chinese (China) male voice - Liwei
 - [ ] Chinese (China) male voice - Wanming
+- [ ] Chinese (Hong Kong) female voice - Fang-Ju
 - [ ] Chinese (Hong Kong) female voice - Hsiao-Yun
 - [ ] Chinese (Hong Kong) female voice - Lien-Hua
 - [ ] Chinese (Hong Kong) female voice - Min-Hua
+- [ ] Chinese (Hong Kong) female voice - Yu-Tzu
 - [ ] Chinese (Hong Kong) male voice - Chi-Yu
 - [ ] Chinese (Hong Kong) male voice - Chun-Han
+- [ ] Chinese (Hong Kong) male voice - Han-Chiang
 - [ ] Chinese (Hong Kong) male voice - Yu-Lun
 - [ ] Chinese (Taiwan) female voice - Mei-Chin
 - [ ] Chinese (Taiwan) female voice - Shu-Min
 - [ ] Chinese (Taiwan) female voice - Ting-Ting
+- [ ] Chinese (Taiwan) female voice - Ya-Ling
+- [ ] Chinese (Taiwan) male voice - Fu-Lai
 - [ ] Chinese (Taiwan) male voice - Kuo-Wei
 - [ ] Chinese (Taiwan) male voice - Yao-Yu
 - [ ] Croatian female voice - Lucija
@@ -66,6 +91,7 @@ This is a revival of the original `zbtts` project.
 - [ ] Danish female voice - Nanna
 - [ ] Danish male voice - Erik
 - [ ] Danish male voice - Henning
+- [ ] Danish male voice - Vincent
 - [ ] Dutch (Belgium) female voice - Elke
 - [ ] Dutch (Belgium) female voice - Jolien
 - [ ] Dutch (Belgium) male voice - Lieven
@@ -78,19 +104,31 @@ This is a revival of the original `zbtts` project.
 - [ ] Dutch (Netherlands) male voice - Lars
 - [ ] Dutch (Netherlands) male voice - Marc
 - [ ] English (Australia) female voice - Ashleigh
+- [ ] English (Australia) female voice - Courtney
+- [ ] English (Australia) female voice - Nicki
+- [ ] English (Australia) female voice - Samantha
 - [ ] English (Australia) female voice - Zoe
 - [ ] English (Australia) male voice - Daniel
+- [ ] English (Australia) male voice - Jayden
+- [ ] English (Australia) male voice - Steve
 - [ ] English (Australia) male voice - Luke
 - [ ] English (Canada) female voice - Jessica
 - [ ] English (Canada) female voice - Leah
+- [ ] English (Great Britain) female voice - Bella
 - [ ] English (Great Britain) female voice - Hannah
 - [ ] English (Great Britain) female voice - Isla
+- [ ] English (Great Britain) female voice - Jane
 - [ ] English (Great Britain) female voice - Layla
 - [ ] English (Great Britain) female voice - Scarlett
+- [ ] English (Great Britain) female voice - Victoria
 - [ ] English (Great Britain) male voice - Ali
+- [ ] English (Great Britain) male voice - Barnaby
 - [ ] English (Great Britain) male voice - Charlie
+- [ ] English (Great Britain) male voice - Gilbert
+- [ ] English (Great Britain) male voice - Hugh
 - [ ] English (Great Britain) male voice - John
 - [ ] English (Great Britain) male voice - Oliver
+- [ ] English (Great Britain) male voice - Ron
 - [ ] English (India) female voice - Anushri
 - [ ] English (India) female voice - Diya
 - [ ] English (India) female voice - Preeti
@@ -98,17 +136,33 @@ This is a revival of the original `zbtts` project.
 - [ ] English (India) male voice - Sundar
 - [ ] English (India) male voice - Vivaan
 - [ ] English (Ireland) male voice - Henry
+- [ ] English (Jamaica) male voice - Jermaine
+- [ ] English (Nigeria) female voice - Babatunde
+- [ ] English (Nigeria) male voice - Mitchell
+- [ ] English (New Zealand) female voice - Kira
+- [ ] English (New Zealand) male voice - Byron
+- [ ] English (Philippines) female voice - Chloe
+- [ ] English (Philippines) male voice - Gabriel
+- [ ] English (Singapore) female voice - Tasha
+- [ ] English (Singapore) male voice - Kevin
 - [ ] English (South Africa) female voice - Mindy
 - [ ] English (South Africa) male voice - Rhett
 - [ ] English (United States) female voice - Audrey
+- [ ] English (United States) female voice - Candice
+- [ ] English (United States) female voice - Elizabeth
 - [ ] English (United States) female voice - Evelyn
 - [ ] English (United States) female voice - Jasmine
+- [ ] English (United States) female voice - Linda
 - [ ] English (United States) female voice - Madison
+- [ ] English (United States) female voice - Patricia
+- [ ] English (United States) female voice - Ruby
 - [ ] English (United States) female voice - Vanessa
 - [ ] English (United States) male voice - Carter
 - [ ] English (United States) male voice - Liam
 - [ ] English (United States) male voice - Mark
 - [ ] English (United States) male voice - Paul
+- [ ] English (United States) male voice - Richard
+- [ ] English (United States) male voice - Robert
 - [ ] English (United States) male voice - Zachary
 - [ ] Estonian male voice - Indrek
 - [ ] Farsi female voice - Nasrin
@@ -119,8 +173,14 @@ This is a revival of the original `zbtts` project.
 - [ ] Filipino male voice - Lakan
 - [ ] Finnish female voice - Marianne
 - [ ] Finnish female voice - Tarja
+- [ ] French (Belgium) female voice - Justine
+- [ ] French (Belgium) female voice - Virginie
+- [ ] French (Belgium) male voice - Lucien
+- [ ] French (Belgium) male voice - Maurice
 - [ ] French (Canada) female voice - Camille
 - [ ] French (Canada) female voice - Juliette
+- [ ] French (Canada) female voice - Ophelie
+- [ ] French (Canada) male voice - Arthur
 - [ ] French (Canada) male voice - Felix
 - [ ] French (Canada) male voice - Jacques
 - [ ] French (France) female voice - Brigitte
@@ -183,7 +243,9 @@ This is a revival of the original `zbtts` project.
 - [ ] Italian male voice - Lorenzo
 - [ ] Italian male voice - Luca
 - [ ] Japanese female voice - Koharu
+- [ ] Japanese female voice - Eiko
 - [ ] Japanese female voice - Miho
+- [ ] Japanese male voice - Aito
 - [ ] Japanese male voice - Eichi
 - [ ] Japanese male voice - Haruto
 - [ ] Kazakh female voice - Gulmira
@@ -195,7 +257,9 @@ This is a revival of the original `zbtts` project.
 - [ ] Kirghiz male voice - Nurlan
 - [ ] Konkani male voice - Rahul
 - [ ] Korean female voice - Chaewon
+- [ ] Korean female voice - Hayoon
 - [ ] Korean female voice - Heosu
+- [ ] Korean male voice - Dohyun
 - [ ] Korean male voice - Junho
 - [ ] Korean male voice - Seonghun
 - [ ] Kurdish (Kurmanji, Turkey) male voice - Azad
@@ -212,8 +276,10 @@ This is a revival of the original `zbtts` project.
 - [ ] Malagasy female voice - Lalaina
 - [ ] Malay female voice - Fatimah
 - [ ] Malay female voice - Khadijah
+- [ ] Malay female voice - Zara
 - [ ] Malay male voice - Farhan
 - [ ] Malay male voice - Hakim
+- [ ] Malay male voice - Ridzuan
 - [ ] Malay male voice - Zikri
 - [ ] Malayalam female voice - Jini
 - [ ] Malayalam female voice - Thulasi
@@ -223,8 +289,10 @@ This is a revival of the original `zbtts` project.
 - [ ] Maori female voice - Anahera
 - [ ] Maori male voice - Wiremu
 - [ ] Marathi female voice - Aishwarya
+- [ ] Marathi female voice - Jaya
 - [ ] Marathi female voice - Vaishnavi
 - [ ] Marathi male voice - Reyansh
+- [ ] Marathi male voice - Vindu
 - [ ] Mongolian male voice - Chingis
 - [ ] Nepali female voice - Kamala
 - [ ] Norwegian female voice - Anja
@@ -255,13 +323,19 @@ This is a revival of the original `zbtts` project.
 - [ ] Portuguese (Portugal) male voice - Marco
 - [ ] Punjabi female voice - Japnoor
 - [ ] Punjabi female voice - Sehej
+- [ ] Punjabi female voice - Shamita
 - [ ] Punjabi male voice - Gurnoor
+- [ ] Punjabi male voice - Nihal
 - [ ] Punjabi male voice - Vikram
 - [ ] Romanian female voice - Andreea
 - [ ] Russian (Latvia) female voice - Ekaterina
+- [ ] Russian (Latvia) female voice - Yeva
+- [ ] Russian (Latvia) male voice - Alyosha
 - [ ] Russian (Russia) female voice - Alena
+- [ ] Russian (Russia) female voice - Annika
 - [ ] Russian (Russia) female voice - Masha
-- [ ] Russian (Russia) female voice - Yeva
+- [ ] Russian (Russia) female voice - Khristina
+- [ ] Russian (Russia) male voice - Artyom
 - [ ] Russian (Russia) male voice - Ilya
 - [ ] Russian (Russia) male voice - Petr
 - [ ] Sámi (Northern, Norway) female voice - Sire
@@ -285,12 +359,18 @@ This is a revival of the original `zbtts` project.
 - [ ] Spanish (Colombia) female voice - Catalina
 - [ ] Spanish (Colombia) female voice - Teresa
 - [ ] Spanish (Colombia) male voice - Lorenzo
+- [ ] Spanish (Cuba) female voice - Francisca
+- [ ] Spanish (Dominican Republic) male voice - Saul
+- [ ] Spanish (Ecuador) male voice - Andres
 - [ ] Spanish (Mexico) female voice - Josefa
 - [ ] Spanish (Mexico) female voice - Silvina
 - [ ] Spanish (Mexico) female voice - Yolanda
 - [ ] Spanish (Mexico) male voice - Paco
 - [ ] Spanish (Mexico) male voice - Rafael
 - [ ] Spanish (Mexico) male voice - Victor
+- [ ] Spanish (Peru) male voice - Federico
+- [ ] Spanish (Puerto Rico) female voice - Irene
+- [ ] Spanish (Puerto Rico) male voice - Mario
 - [ ] Spanish (Spain) female voice - Graciela
 - [ ] Spanish (Spain) female voice - Ines
 - [ ] Spanish (Spain) female voice - Paola
@@ -300,6 +380,7 @@ This is a revival of the original `zbtts` project.
 - [ ] Spanish (Spain) male voice - Javier
 - [ ] Spanish (Spain) male voice - Juan
 - [ ] Spanish (Spain) male voice - Oscar
+- [ ] Spanish (Venezuela) female voice - Macrina
 - [ ] Swahili male voice - Simba
 - [ ] Swedish female voice - Elsa
 - [ ] Swedish female voice - Linnea
@@ -327,9 +408,13 @@ This is a revival of the original `zbtts` project.
 - [ ] Turkish male voice - Enes
 - [ ] Turkish male voice - Mehmet
 - [ ] Ukrainian female voice - Vladislava
+- [ ] Urdu (India) female voice - Sabira
 - [ ] Urdu (India) female voice - Shagufta
 - [ ] Urdu (India) male voice - Hamza
+- [ ] Urdu (India) male voice - Ojas
 - [ ] Urdu (Pakistan) female voice - Yasmeen
+- [ ] Urdu (Pakistan) female voice - Inaya
+- [ ] Urdu (Pakistan) male voice - Ayaan
 - [ ] Vietnamese female voice - Bich
 - [ ] Vietnamese female voice - Huyen
 - [ ] Vietnamese female voice - Linh
