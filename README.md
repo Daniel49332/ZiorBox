@@ -27,7 +27,9 @@ This is a revival of the original `zbtts` project.
 - [ ] Belarusian male voice - Sergey
 - [ ] Bengali (Bangladesh) male voice - Ritwik
 - [ ] Bengali (India) female voice - Nandini
+- [ ] Bengali (India) female voice - Purnima
 - [ ] Bengali (India) male voice - Sabyasachi
+- [ ] Bengali (India) male voice - Tanmay
 - [ ] Bosnian male voice - Davud
 - [ ] Bulgarian female voice - Nikolina
 - [ ] Bulgarian male voice - Kaloyan
@@ -61,12 +63,18 @@ This is a revival of the original `zbtts` project.
 - [ ] Danish female voice - Dorthe
 - [ ] Danish female voice - Liva
 - [ ] Danish female voice - Marie
+- [ ] Danish female voice - Nanna
+- [ ] Danish male voice - Erik
 - [ ] Danish male voice - Henning
 - [ ] Dutch (Belgium) female voice - Elke
+- [ ] Dutch (Belgium) female voice - Jolien
 - [ ] Dutch (Belgium) male voice - Lieven
+- [ ] Dutch (Belgium) male voice - Ward
 - [ ] Dutch (Netherlands) female voice - Eva
 - [ ] Dutch (Netherlands) female voice - Lotte
+- [ ] Dutch (Netherlands) female voice - Merel
 - [ ] Dutch (Netherlands) female voice - Verona
+- [ ] Dutch (Netherlands) male voice - Daan
 - [ ] Dutch (Netherlands) male voice - Lars
 - [ ] Dutch (Netherlands) male voice - Marc
 - [ ] English (Australia) female voice - Ashleigh
@@ -76,15 +84,19 @@ This is a revival of the original `zbtts` project.
 - [ ] English (Canada) female voice - Jessica
 - [ ] English (Canada) female voice - Leah
 - [ ] English (Great Britain) female voice - Hannah
+- [ ] English (Great Britain) female voice - Isla
 - [ ] English (Great Britain) female voice - Layla
 - [ ] English (Great Britain) female voice - Scarlett
 - [ ] English (Great Britain) male voice - Ali
 - [ ] English (Great Britain) male voice - Charlie
+- [ ] English (Great Britain) male voice - John
 - [ ] English (Great Britain) male voice - Oliver
 - [ ] English (India) female voice - Anushri
 - [ ] English (India) female voice - Diya
+- [ ] English (India) female voice - Preeti
 - [ ] English (India) male voice - Satya
 - [ ] English (India) male voice - Sundar
+- [ ] English (India) male voice - Vivaan
 - [ ] English (Ireland) male voice - Henry
 - [ ] English (South Africa) female voice - Mindy
 - [ ] English (South Africa) male voice - Rhett
@@ -112,9 +124,11 @@ This is a revival of the original `zbtts` project.
 - [ ] French (Canada) male voice - Felix
 - [ ] French (Canada) male voice - Jacques
 - [ ] French (France) female voice - Brigitte
+- [ ] French (France) female voice - Caroline
 - [ ] French (France) female voice - Emilie
 - [ ] French (France) female voice - Lina
 - [ ] French (France) male voice - Marcel
+- [ ] French (France) male voice - Raphael
 - [ ] French (France) male voice - Simon
 - [ ] French (Switzerland) male voice - Pierre
 - [ ] Frisian female voice - Fenna
@@ -128,8 +142,10 @@ This is a revival of the original `zbtts` project.
 - [ ] German (Austria) male voice - Helmut
 - [ ] German (Germany) female voice - Angelika
 - [ ] German (Germany) female voice - Karolina
+- [ ] German (Germany) female voice - Mila
 - [ ] German (Germany) female voice - Nina
 - [ ] German (Germany) male voice - Albert
+- [ ] German (Germany) male voice - Kurt
 - [ ] German (Germany) male voice - Oskar
 - [ ] German (Germany) male voice - Sebastian
 - [ ] German (Switzerland) male voice - Dieter
@@ -160,9 +176,11 @@ This is a revival of the original `zbtts` project.
 - [ ] Indonesian female voice - Putri
 - [ ] Indonesian male voice - Bayu
 - [ ] Indonesian male voice - Budi
+- [ ] Italian female voice - Gianna
 - [ ] Italian female voice - Stella
 - [ ] Italian female voice - Valentina
 - [ ] Italian male voice - Alessandro
+- [ ] Italian male voice - Lorenzo
 - [ ] Italian male voice - Luca
 - [ ] Japanese female voice - Koharu
 - [ ] Japanese female voice - Miho
@@ -191,6 +209,7 @@ This is a revival of the original `zbtts` project.
 - [ ] Luxembourgish female voice - Laura
 - [ ] Luxembourgish male voice - Heinrich
 - [ ] Macedonian male voice - Goran
+- [ ] Malagasy female voice - Lalaina
 - [ ] Malay female voice - Fatimah
 - [ ] Malay female voice - Khadijah
 - [ ] Malay male voice - Farhan
@@ -208,24 +227,32 @@ This is a revival of the original `zbtts` project.
 - [ ] Marathi male voice - Reyansh
 - [ ] Mongolian male voice - Chingis
 - [ ] Nepali female voice - Kamala
+- [ ] Norwegian female voice - Anja
 - [ ] Norwegian female voice - Malena
 - [ ] Norwegian female voice - Nora
 - [ ] Norwegian female voice - Thea
 - [ ] Norwegian male voice - Aksel
+- [ ] Norwegian male voice - Emil
 - [ ] Norwegian male voice - Jacob
 - [ ] Odia male voice - Kamal
 - [ ] Polish female voice - Amelia
 - [ ] Polish female voice - Karol
 - [ ] Polish female voice - Klaudia
+- [ ] Polish female voice - Monika
 - [ ] Polish male voice - Stanislaw
+- [ ] Polish male voice - Szymon
 - [ ] Polish male voice - Tomasz
 - [ ] Portuguese (Brazil) female voice - Alice
 - [ ] Portuguese (Brazil) female voice - Claudia
+- [ ] Portuguese (Brazil) female voice - Iara
 - [ ] Portuguese (Brazil) male voice - Joao
+- [ ] Portuguese (Brazil) male voice - Manuel
 - [ ] Portuguese (Portugal) female voice - Beatriz
 - [ ] Portuguese (Portugal) female voice - Carolina
+- [ ] Portuguese (Portugal) female voice - Mariana
 - [ ] Portuguese (Portugal) male voice - Francisco
 - [ ] Portuguese (Portugal) male voice - Lucas
+- [ ] Portuguese (Portugal) male voice - Marco
 - [ ] Punjabi female voice - Japnoor
 - [ ] Punjabi female voice - Sehej
 - [ ] Punjabi male voice - Gurnoor
@@ -241,12 +268,17 @@ This is a revival of the original `zbtts` project.
 - [ ] Sámi (Northern, Norway) male voice - Guhtur
 - [x] Sámi (Lule, Sweden) male voice - Mahttu
 - [ ] Serbian female voice - Aleksandra
+- [ ] Sesotho female voice - Naledi
+- [ ] Sesotho male voice - Tshepo
+- [ ] Setswana female voice - Lerato
+- [ ] Setswana male voice - Mpho
 - [ ] Shona female voice - Tapuwa
 - [ ] Sindhi male voice - Salil
 - [ ] Sinhala female voice - Myra
 - [ ] Slovak female voice - Eliska
 - [ ] Slovak male voice - Tobias
 - [ ] Slovene male voice - Andrej
+- [ ] Somali female voice - Sagal
 - [ ] Spanish (Argentina) female voice - Lorena
 - [ ] Spanish (Argentina) male voice - Dario
 - [ ] Spanish (Chile) female voice - Karina
@@ -255,13 +287,19 @@ This is a revival of the original `zbtts` project.
 - [ ] Spanish (Colombia) male voice - Lorenzo
 - [ ] Spanish (Mexico) female voice - Josefa
 - [ ] Spanish (Mexico) female voice - Silvina
+- [ ] Spanish (Mexico) female voice - Yolanda
 - [ ] Spanish (Mexico) male voice - Paco
 - [ ] Spanish (Mexico) male voice - Rafael
+- [ ] Spanish (Mexico) male voice - Victor
 - [ ] Spanish (Spain) female voice - Graciela
 - [ ] Spanish (Spain) female voice - Ines
+- [ ] Spanish (Spain) female voice - Paola
 - [ ] Spanish (Spain) female voice - Rosalinda
+- [ ] Spanish (Spain) female voice - Tania
+- [ ] Spanish (Spain) male voice - Carlos
 - [ ] Spanish (Spain) male voice - Javier
 - [ ] Spanish (Spain) male voice - Juan
+- [ ] Spanish (Spain) male voice - Oscar
 - [ ] Swahili male voice - Simba
 - [ ] Swedish female voice - Elsa
 - [ ] Swedish female voice - Linnea
@@ -279,7 +317,9 @@ This is a revival of the original `zbtts` project.
 - [ ] Telugu male voice - Manohar
 - [ ] Thai female voice - Fahsah
 - [ ] Thai female voice - Mali
+- [ ] Thai female voice - Saylee
 - [ ] Thai male voice - Arthit
+- [ ] Thai male voice - Chaisiri
 - [ ] Thai male voice - Somchai
 - [ ] Turkish female voice - Elif
 - [ ] Turkish female voice - Miray
