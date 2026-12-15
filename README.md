@@ -1,5 +1,8 @@
 # ZiorBox Speech V1
 This is a revival of the original `zbtts` project.
+
+(Listen to voice samples)[https://daniel49332.github.io/ziorbox-voices/]
+
 ## The Voices
 |    | Key                   | Language | License | Dataset | Speakers | Phonemizer |
 | -- | --------------------- | -------- | ------- | ------- | -------- | ---------- |
