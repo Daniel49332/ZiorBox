@@ -117,7 +117,9 @@ This is a revival of the original `zbtts` project.
 - [ ] French (France) male voice - Marcel
 - [ ] French (France) male voice - Simon
 - [ ] French (Switzerland) male voice - Pierre
-- [ ] Fula (Pulaar) female voice - Cynthia
+- [ ] Frisian female voice - Fenna
+- [ ] Frisian male voice - Douwe
+- [ ] Fula (Pulaar) female voice - Coumba
 - [ ] Gaelic (Ireland) female voice - Roisin
 - [ ] Gaelic (Ireland) male voice - Tadhg
 - [ ] Gaelic (Scotland) male voice - Seumas
@@ -182,10 +184,10 @@ This is a revival of the original `zbtts` project.
 - [ ] Kurdish (Sorani, Iraq) male voice - Lawin
 - [ ] Lao female voice - Dokphone
 - [ ] Latvian male voice - Juris
-- [ ] Lingala male voice - Mobi
-- [ ] Lingala male voice - Williame
+- [ ] Lingala male voice - Bondeko
+- [ ] Lingala male voice - Elombe
 - [ ] Lithuanian male voice - Nojus
-- [ ] Luganda male voice - Gaetano
+- [ ] Luganda male voice - Kizza
 - [ ] Luxembourgish female voice - Laura
 - [ ] Luxembourgish male voice - Heinrich
 - [ ] Macedonian male voice - Goran
@@ -296,8 +298,8 @@ This is a revival of the original `zbtts` project.
 - [ ] Vietnamese male voice - Viet
 - [ ] Welsh female voice - Lowri
 - [ ] Welsh male voice - Adam
-- [ ] Wolof male voice - Vince
-- [ ] Xhosa female voice - Lerato
-- [ ] Xhosa male voice - Thami
+- [ ] Wolof male voice - Moussa
+- [ ] Xhosa female voice - Thandi
+- [ ] Xhosa male voice - Siyabonga
 - [ ] Yourba female voice - Nike
-- [ ] Zulu female voice - Abby
+- [ ] Zulu female voice - Amahle
