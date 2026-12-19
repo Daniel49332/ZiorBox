@@ -11,34 +11,20 @@ You can view our datasets below or on [this link](https://huggingface.co/dataset
 | 🇸🇪 | [`smj_SE-mahttu-medium`](https://huggingface.co/DanielBitten/zb-piper-voices/tree/main/smj/smj_SE/mahttu/medium) | julevsámegiella (Lule Saami) | CC BY-NC 4.0 | [Link](https://github.com/Daniel49332/ZiorBox/releases/download/1.0.0/smj-SE-Mahttu.zip) | 1 | espeak |
 
 # Voice task list
+## Version 1.0.0 and over
 - [ ] Afrikaans female voice - Sonya
 - [ ] Albanian male voice - Dardan
 - [ ] Amharic female voice - Genet
 - [ ] Amharic male voice - Mulugeta
-- [ ] Arabic (Gulf, Bahrain) male voice - Ibrahim
-- [ ] Arabic (Gulf, Kuwait) female voice - Farah
-- [ ] Arabic (Gulf, Oman) female voice - Zeinab
-- [ ] Arabic (Gulf, Qatar) female voice - Ayla
 - [ ] Arabic (Gulf, U.A.E.) female voice - Noora
 - [ ] Arabic (Gulf, U.A.E.) male voice - Ismael
-- [ ] Arabic (Levantine, Jordan) male voice - Omar
-- [ ] Arabic (Levantine, Lebanon) male voice - Bilal
-- [ ] Arabic (Levantine, Palestine) male voice - Abbas
-- [ ] Arabic (Levantine, Syria) female voice - Laila
-- [ ] Arabic (Maghrebi, Algeria) female voice - Amina
-- [ ] Arabic (Maghrebi, Libya) female voice - Maryam
-- [ ] Arabic (Maghrebi, Morocco) male voice - Malik
-- [ ] Arabic (Maghrebi, Tunisia) male voice - Khalid
 - [ ] Arabic (Standard, Egypt) female voice - Sana
 - [ ] Arabic (Standard, Egypt) male voice - Yusuf
-- [ ] Arabic (Standard, Iraq) female voice - Amal
 - [ ] Arabic (Standard, Saudi Arabia) female voice - Aisha
 - [ ] Arabic (Standard, Saudi Arabia) female voice - Mouna
 - [ ] Arabic (Standard, Saudi Arabia) female voice - Salma
 - [ ] Arabic (Standard, Saudi Arabia) male voice - Ahmad
-- [ ] Arabic (Standard, Saudi Arabia) male voice - Hazem
 - [ ] Arabic (Standard, Saudi Arabia) male voice - Jamal
-- [ ] Arabic (Standard, Sudan) male voice - Tariq
 - [ ] Armenian female voice - Lusine
 - [ ] Armenian male voice - Tigran
 - [ ] Assamese male voice - Akash
@@ -53,31 +39,21 @@ You can view our datasets below or on [this link](https://huggingface.co/dataset
 - [ ] Bengali (India) male voice - Tanmay
 - [ ] Bosnian male voice - Davud
 - [ ] Bulgarian female voice - Nikolina
-- [ ] Bulgarian male voice - Kaloyan
 - [ ] Burmese male voice - Thiha
-- [ ] Catalan female voice - Aina
 - [ ] Catalan female voice - Martina
-- [ ] Chichewa male voice - Mwayi
 - [ ] Chinese (China) female voice - Jiarong
 - [ ] Chinese (China) female voice - Haixia
 - [ ] Chinese (China) female voice - Mingli
-- [ ] Chinese (China) female voice - Xiaolei
 - [ ] Chinese (China) male voice - Baihua
 - [ ] Chinese (China) male voice - Daming
-- [ ] Chinese (China) male voice - Jianwen
-- [ ] Chinese (China) male voice - Liwei
 - [ ] Chinese (China) male voice - Wanming
 - [ ] Chinese (Hong Kong) female voice - Fang-Ju
 - [ ] Chinese (Hong Kong) female voice - Hsiao-Yun
 - [ ] Chinese (Hong Kong) female voice - Lien-Hua
-- [ ] Chinese (Hong Kong) female voice - Min-Hua
 - [ ] Chinese (Hong Kong) female voice - Yu-Tzu
-- [ ] Chinese (Hong Kong) male voice - Chi-Yu
 - [ ] Chinese (Hong Kong) male voice - Chun-Han
 - [ ] Chinese (Hong Kong) male voice - Han-Chiang
 - [ ] Chinese (Hong Kong) male voice - Yu-Lun
-- [ ] Chinese (Taiwan) female voice - Mei-Chin
-- [ ] Chinese (Taiwan) female voice - Shu-Min
 - [ ] Chinese (Taiwan) female voice - Ting-Ting
 - [ ] Chinese (Taiwan) female voice - Ya-Ling
 - [ ] Chinese (Taiwan) male voice - Fu-Lai
@@ -85,16 +61,12 @@ You can view our datasets below or on [this link](https://huggingface.co/dataset
 - [ ] Chinese (Taiwan) male voice - Yao-Yu
 - [ ] Croatian female voice - Lucija
 - [ ] Croatian male voice - Jakov
-- [ ] Croatian male voice - Petar
 - [ ] Czech female voice - Silvia
-- [ ] Czech male voice - Vojtech
 - [ ] Danish female voice - Dorthe
 - [ ] Danish female voice - Liva
 - [ ] Danish female voice - Marie
 - [ ] Danish female voice - Nanna
-- [ ] Danish male voice - Erik
 - [ ] Danish male voice - Henning
-- [ ] Danish male voice - Vincent
 - [ ] Dutch (Belgium) female voice - Elke
 - [ ] Dutch (Belgium) female voice - Jolien
 - [ ] Dutch (Belgium) male voice - Lieven
@@ -108,27 +80,15 @@ You can view our datasets below or on [this link](https://huggingface.co/dataset
 - [ ] Dutch (Netherlands) male voice - Marc
 - [ ] English (Australia) female voice - Ashleigh
 - [ ] English (Australia) female voice - Courtney
-- [ ] English (Australia) female voice - Nicki
-- [ ] English (Australia) female voice - Samantha
 - [ ] English (Australia) female voice - Zoe
 - [ ] English (Australia) male voice - Daniel
 - [ ] English (Australia) male voice - Jayden
-- [ ] English (Australia) male voice - Steve
 - [ ] English (Australia) male voice - Luke
-- [ ] English (Canada) female voice - Jessica
-- [ ] English (Canada) female voice - Leah
 - [ ] English (Great Britain) female voice - Bella
-- [ ] English (Great Britain) female voice - Hannah
-- [ ] English (Great Britain) female voice - Isla
-- [ ] English (Great Britain) female voice - Jane
 - [ ] English (Great Britain) female voice - Layla
 - [ ] English (Great Britain) female voice - Scarlett
 - [ ] English (Great Britain) female voice - Victoria
 - [ ] English (Great Britain) male voice - Ali
-- [ ] English (Great Britain) male voice - Barnaby
-- [ ] English (Great Britain) male voice - Charlie
-- [ ] English (Great Britain) male voice - Gilbert
-- [ ] English (Great Britain) male voice - Hugh
 - [ ] English (Great Britain) male voice - John
 - [ ] English (Great Britain) male voice - Oliver
 - [ ] English (Great Britain) male voice - Ron
@@ -138,48 +98,20 @@ You can view our datasets below or on [this link](https://huggingface.co/dataset
 - [ ] English (India) male voice - Satya
 - [ ] English (India) male voice - Sundar
 - [ ] English (India) male voice - Vivaan
-- [ ] English (Ireland) male voice - Henry
-- [ ] English (Jamaica) male voice - Jermaine
-- [ ] English (Nigeria) female voice - Babatunde
-- [ ] English (Nigeria) male voice - Mitchell
-- [ ] English (New Zealand) female voice - Kira
-- [ ] English (New Zealand) male voice - Byron
-- [ ] English (Philippines) female voice - Chloe
-- [ ] English (Philippines) male voice - Gabriel
-- [ ] English (Singapore) female voice - Tasha
-- [ ] English (Singapore) male voice - Kevin
-- [ ] English (South Africa) female voice - Mindy
-- [ ] English (South Africa) male voice - Rhett
 - [ ] English (United States) female voice - Audrey
-- [ ] English (United States) female voice - Candice
-- [ ] English (United States) female voice - Elizabeth
 - [ ] English (United States) female voice - Evelyn
 - [ ] English (United States) female voice - Jasmine
-- [ ] English (United States) female voice - Linda
 - [ ] English (United States) female voice - Madison
-- [ ] English (United States) female voice - Patricia
-- [ ] English (United States) female voice - Ruby
 - [ ] English (United States) female voice - Vanessa
 - [ ] English (United States) male voice - Carter
 - [ ] English (United States) male voice - Liam
 - [ ] English (United States) male voice - Mark
 - [ ] English (United States) male voice - Paul
-- [ ] English (United States) male voice - Richard
-- [ ] English (United States) male voice - Robert
 - [ ] English (United States) male voice - Zachary
 - [ ] Estonian male voice - Indrek
 - [ ] Farsi female voice - Nasrin
 - [ ] Farsi male voice - Ramin
-- [ ] Filipino female voice - Ligaya
-- [ ] Filipino female voice - Tala
-- [ ] Filipino male voice - Bayani
-- [ ] Filipino male voice - Lakan
 - [ ] Finnish female voice - Marianne
-- [ ] Finnish female voice - Tarja
-- [ ] French (Belgium) female voice - Justine
-- [ ] French (Belgium) female voice - Virginie
-- [ ] French (Belgium) male voice - Lucien
-- [ ] French (Belgium) male voice - Maurice
 - [ ] French (Canada) female voice - Camille
 - [ ] French (Canada) female voice - Juliette
 - [ ] French (Canada) female voice - Ophelie
@@ -189,18 +121,11 @@ You can view our datasets below or on [this link](https://huggingface.co/dataset
 - [ ] French (France) female voice - Brigitte
 - [ ] French (France) female voice - Caroline
 - [ ] French (France) female voice - Emilie
-- [ ] French (France) female voice - Lina
 - [ ] French (France) male voice - Marcel
-- [ ] French (France) male voice - Raphael
 - [ ] French (France) male voice - Simon
-- [ ] French (Switzerland) male voice - Pierre
-- [ ] Frisian female voice - Fenna
-- [ ] Frisian male voice - Douwe
-- [ ] Fula (Pulaar) female voice - Coumba
 - [ ] Gaelic (Ireland) female voice - Roisin
 - [ ] Gaelic (Ireland) male voice - Tadhg
 - [ ] Gaelic (Scotland) male voice - Seumas
-- [ ] Galician female voice - Xoana
 - [ ] Georgian male voice - Giorgi
 - [ ] German (Austria) male voice - Helmut
 - [ ] German (Germany) female voice - Angelika
@@ -218,12 +143,9 @@ You can view our datasets below or on [this link](https://huggingface.co/dataset
 - [ ] Gujarati female voice - Priyanshi
 - [ ] Gujarati male voice - Kiaan
 - [ ] Gujarati male voice - Shaurya
-- [ ] Hausa female voice - Ario
-- [ ] Hausa male voice - Bashir
 - [ ] Hebrew female voice - Avigail
 - [ ] Hebrew female voice - Shira
 - [ ] Hebrew male voice - Binyamin
-- [ ] Hebrew male voice - Doron
 - [ ] Hebrew male voice - Elijah
 - [ ] Hindi female voice - Jaya
 - [ ] Hindi female voice - Lakshmi
@@ -232,11 +154,9 @@ You can view our datasets below or on [this link](https://huggingface.co/dataset
 - [ ] Hindi male voice - Arnav
 - [ ] Hindi male voice - Rudra
 - [ ] Hungarian female voice - Tunde
-- [ ] Hungarian male voice - Ishtevan
 - [ ] Icelandic female voice - Helga
 - [ ] Indonesian female voice - Annisa
 - [ ] Indonesian female voice - Indah
-- [ ] Indonesian female voice - Putri
 - [ ] Indonesian male voice - Bayu
 - [ ] Indonesian male voice - Budi
 - [ ] Italian female voice - Gianna
@@ -246,7 +166,6 @@ You can view our datasets below or on [this link](https://huggingface.co/dataset
 - [ ] Italian male voice - Lorenzo
 - [ ] Italian male voice - Luca
 - [ ] Japanese female voice - Koharu
-- [ ] Japanese female voice - Eiko
 - [ ] Japanese female voice - Miho
 - [ ] Japanese male voice - Aito
 - [ ] Japanese male voice - Eichi
@@ -256,7 +175,6 @@ You can view our datasets below or on [this link](https://huggingface.co/dataset
 - [ ] Kannada female voice - Megha
 - [ ] Kannada male voice - Manan
 - [ ] Kannada male voice - Varun
-- [ ] Khmer female voice - Bopha
 - [ ] Kirghiz male voice - Nurlan
 - [ ] Konkani male voice - Rahul
 - [ ] Korean female voice - Chaewon
@@ -266,22 +184,15 @@ You can view our datasets below or on [this link](https://huggingface.co/dataset
 - [ ] Korean male voice - Junho
 - [ ] Korean male voice - Seonghun
 - [ ] Kurdish (Kurmanji, Turkey) male voice - Azad
-- [ ] Kurdish (Sorani, Iraq) male voice - Lawin
-- [ ] Lao female voice - Dokphone
 - [ ] Latvian male voice - Juris
-- [ ] Lingala male voice - Bondeko
-- [ ] Lingala male voice - Elombe
 - [ ] Lithuanian male voice - Nojus
-- [ ] Luganda male voice - Kizza
 - [ ] Luxembourgish female voice - Laura
 - [ ] Luxembourgish male voice - Heinrich
 - [ ] Macedonian male voice - Goran
-- [ ] Malagasy female voice - Lalaina
 - [ ] Malay female voice - Fatimah
 - [ ] Malay female voice - Khadijah
 - [ ] Malay female voice - Zara
 - [ ] Malay male voice - Farhan
-- [ ] Malay male voice - Hakim
 - [ ] Malay male voice - Ridzuan
 - [ ] Malay male voice - Zikri
 - [ ] Malayalam female voice - Jini
@@ -296,7 +207,6 @@ You can view our datasets below or on [this link](https://huggingface.co/dataset
 - [ ] Marathi female voice - Vaishnavi
 - [ ] Marathi male voice - Reyansh
 - [ ] Marathi male voice - Vindu
-- [ ] Mongolian male voice - Chingis
 - [ ] Nepali female voice - Kamala
 - [ ] Norwegian female voice - Anja
 - [ ] Norwegian female voice - Malena
@@ -326,36 +236,22 @@ You can view our datasets below or on [this link](https://huggingface.co/dataset
 - [ ] Portuguese (Portugal) male voice - Marco
 - [ ] Punjabi female voice - Japnoor
 - [ ] Punjabi female voice - Sehej
-- [ ] Punjabi female voice - Shamita
 - [ ] Punjabi male voice - Gurnoor
-- [ ] Punjabi male voice - Nihal
 - [ ] Punjabi male voice - Vikram
 - [ ] Romanian female voice - Andreea
-- [ ] Russian (Latvia) female voice - Ekaterina
 - [ ] Russian (Latvia) female voice - Yeva
-- [ ] Russian (Latvia) male voice - Alyosha
 - [ ] Russian (Russia) female voice - Alena
-- [ ] Russian (Russia) female voice - Annika
-- [ ] Russian (Russia) female voice - Masha
 - [ ] Russian (Russia) female voice - Khristina
-- [ ] Russian (Russia) male voice - Artyom
+- [ ] Russian (Russia) female voice - Masha
 - [ ] Russian (Russia) male voice - Ilya
 - [ ] Russian (Russia) male voice - Petr
-- [ ] Sámi (Northern, Norway) female voice - Sire
-- [ ] Sámi (Northern, Norway) male voice - Guhtur
 - [x] Sámi (Lule, Sweden) male voice - Mahttu
 - [ ] Serbian female voice - Aleksandra
-- [ ] Sesotho female voice - Naledi
-- [ ] Sesotho male voice - Tshepo
 - [ ] Setswana female voice - Lerato
 - [ ] Setswana male voice - Mpho
-- [ ] Shona female voice - Tapuwa
 - [ ] Sindhi male voice - Salil
 - [ ] Sinhala female voice - Myra
 - [ ] Slovak female voice - Eliska
-- [ ] Slovak male voice - Tobias
-- [ ] Slovene male voice - Andrej
-- [ ] Somali female voice - Sagal
 - [ ] Spanish (Argentina) female voice - Lorena
 - [ ] Spanish (Argentina) male voice - Dario
 - [ ] Spanish (Chile) female voice - Karina
@@ -401,9 +297,6 @@ You can view our datasets below or on [this link](https://huggingface.co/dataset
 - [ ] Telugu male voice - Manohar
 - [ ] Thai female voice - Fahsah
 - [ ] Thai female voice - Mali
-- [ ] Thai female voice - Saylee
-- [ ] Thai male voice - Arthit
-- [ ] Thai male voice - Chaisiri
 - [ ] Thai male voice - Somchai
 - [ ] Turkish female voice - Elif
 - [ ] Turkish female voice - Miray
@@ -422,12 +315,125 @@ You can view our datasets below or on [this link](https://huggingface.co/dataset
 - [ ] Vietnamese female voice - Huyen
 - [ ] Vietnamese female voice - Linh
 - [ ] Vietnamese male voice - Danh
-- [ ] Vietnamese male voice - Phuong
 - [ ] Vietnamese male voice - Viet
 - [ ] Welsh female voice - Lowri
 - [ ] Welsh male voice - Adam
-- [ ] Wolof male voice - Moussa
+## Version 2.0.0 and over
+- [ ] Arabic (Gulf, Bahrain) male voice - Ibrahim
+- [ ] Arabic (Gulf, Kuwait) female voice - Farah
+- [ ] Arabic (Gulf, Oman) female voice - Zeinab
+- [ ] Arabic (Gulf, Qatar) female voice - Ayla
+- [ ] Arabic (Levantine, Jordan) male voice - Omar
+- [ ] Arabic (Levantine, Lebanon) male voice - Bilal
+- [ ] Arabic (Levantine, Palestine) male voice - Abbas
+- [ ] Arabic (Levantine, Syria) female voice - Laila
+- [ ] Arabic (Maghrebi, Algeria) female voice - Amina
+- [ ] Arabic (Maghrebi, Libya) female voice - Maryam
+- [ ] Arabic (Maghrebi, Morocco) male voice - Malik
+- [ ] Arabic (Maghrebi, Tunisia) male voice - Khalid
+- [ ] Arabic (Standard, Saudi Arabia) male voice - Hazem
+- [ ] Bulgarian male voice - Kaloyan
+- [ ] Catalan female voice - Aina
+- [ ] Chichewa male voice - Mwayi
+- [ ] Chinese (China) female voice - Xiaolei
+- [ ] Chinese (China) male voice - Jianwen
+- [ ] Chinese (China) male voice - Liwei
+- [ ] Chinese (Hong Kong) female voice - Min-Hua
+- [ ] Chinese (Hong Kong) male voice - Chi-Yu
+- [ ] Chinese (Taiwan) female voice - Mei-Chin
+- [ ] Chinese (Taiwan) female voice - Shu-Min
+- [ ] Croatian male voice - Petar
+- [ ] Czech male voice - Vojtech
+- [ ] Danish male voice - Erik
+- [ ] Danish male voice - Vincent
+- [ ] English (Australia) female voice - Nicki
+- [ ] English (Australia) female voice - Samantha
+- [ ] English (Australia) male voice - Steve
+- [ ] English (Canada) female voice - Jessica
+- [ ] English (Canada) female voice - Leah
+- [ ] English (Great Britain) female voice - Hannah
+- [ ] English (Great Britain) female voice - Isla
+- [ ] English (Great Britain) female voice - Jane
+- [ ] English (Great Britain) male voice - Barnaby
+- [ ] English (Great Britain) male voice - Charlie
+- [ ] English (Great Britain) male voice - Gilbert
+- [ ] English (Great Britain) male voice - Hugh
+- [ ] English (Ireland) male voice - Henry
+- [ ] English (Jamaica) male voice - Jermaine
+- [ ] English (Nigeria) female voice - Babatunde
+- [ ] English (Nigeria) male voice - Mitchell
+- [ ] English (New Zealand) female voice - Kira
+- [ ] English (New Zealand) male voice - Byron
+- [ ] English (Singapore) female voice - Tasha
+- [ ] English (Singapore) male voice - Kevin
+- [ ] English (South Africa) female voice - Mindy
+- [ ] English (South Africa) male voice - Rhett
+- [ ] English (United States) female voice - Elizabeth
+- [ ] English (United States) female voice - Linda
+- [ ] English (United States) female voice - Patricia
+- [ ] English (United States) female voice - Ruby
+- [ ] English (United States) male voice - Richard
+- [ ] English (United States) male voice - Robert
+- [ ] Filipino female voice - Ligaya
+- [ ] Filipino female voice - Tala
+- [ ] Filipino male voice - Bayani
+- [ ] Filipino male voice - Lakan
+- [ ] Finnish female voice - Tarja
+- [ ] French (Belgium) female voice - Justine
+- [ ] French (Belgium) male voice - Maurice
+- [ ] French (France) female voice - Lina
+- [ ] French (France) male voice - Raphael
+- [ ] French (Switzerland) male voice - Pierre
+- [ ] Frisian female voice - Fenna
+- [ ] Frisian male voice - Douwe
+- [ ] Hebrew male voice - Doron
+- [ ] Hindi female voice - Riya
+- [ ] Hindi male voice - Prahal
+- [ ] Hungarian male voice - Ishtevan
+- [ ] Indonesian female voice - Putri
+- [ ] Japanese female voice - Eiko
+- [ ] Lingala male voice - Bondeko
+- [ ] Lingala male voice - Elombe
+- [ ] Malay male voice - Hakim
+- [ ] Mongolian male voice - Chingis
+- [ ] Punjabi female voice - Shamita
+- [ ] Punjabi male voice - Nihal
+- [ ] Russian (Latvia) female voice - Ekaterina
+- [ ] Russian (Latvia) male voice - Alyosha
+- [ ] Russian (Russia) female voice - Annika
+- [ ] Russian (Russia) male voice - Artyom
+- [ ] Sámi (Northern, Norway) female voice - Sire
+- [ ] Sámi (Northern, Norway) male voice - Guhtur
+- [ ] Sesotho female voice - Naledi
+- [ ] Sesotho male voice - Tshepo
+- [ ] Slovak male voice - Tobias
+- [ ] Slovene male voice - Andrej
+- [ ] Somali female voice - Sagal
+- [ ] Thai male voice - Chaisiri
+- [ ] Vietnamese male voice - Phuong
 - [ ] Xhosa female voice - Thandi
 - [ ] Xhosa male voice - Siyabonga
+## Version 3.0.0 and over
+- [ ] Arabic (Standard, Iraq) female voice - Amal
+- [ ] Arabic (Standard, Sudan) male voice - Tariq
+- [ ] English (Nigeria) female voice - Ashanti
+- [ ] English (Philippines) female voice - Chloe
+- [ ] English (Philippines) male voice - Gabriel
+- [ ] English (United States) female voice - Candice
+- [ ] French (Belgium) female voice - Virginie
+- [ ] French (Belgium) male voice - Lucien
+- [ ] Fula (Pulaar) female voice - Coumba
+- [ ] Galician female voice - Xoana
+- [ ] Hausa female voice - Ario
+- [ ] Hausa male voice - Bashir
+- [ ] Khmer female voice - Bopha
+- [ ] Kurdish (Sorani, Iraq) male voice - Lawin
+- [ ] Lao female voice - Dokphone
+- [ ] Luganda male voice - Kizza
+- [ ] Malagasy female voice - Lalaina
+- [ ] Shona female voice - Tapuwa
+- [ ] Thai female voice - Saylee
+- [ ] Thai male voice - Arthit
+- [ ] Wolof male voice - Moussa
 - [ ] Yourba female voice - Nike
 - [ ] Zulu female voice - Amahle
