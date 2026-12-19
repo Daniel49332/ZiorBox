@@ -252,34 +252,15 @@ You can view our datasets below or on [this link](https://huggingface.co/dataset
 - [ ] Sindhi male voice - Salil
 - [ ] Sinhala female voice - Myra
 - [ ] Slovak female voice - Eliska
-- [ ] Spanish (Argentina) female voice - Lorena
-- [ ] Spanish (Argentina) male voice - Dario
-- [ ] Spanish (Chile) female voice - Karina
-- [ ] Spanish (Colombia) female voice - Catalina
-- [ ] Spanish (Colombia) female voice - Teresa
-- [ ] Spanish (Colombia) male voice - Lorenzo
-- [ ] Spanish (Cuba) female voice - Francisca
-- [ ] Spanish (Dominican Republic) male voice - Saul
-- [ ] Spanish (Ecuador) male voice - Andres
 - [ ] Spanish (Mexico) female voice - Josefa
 - [ ] Spanish (Mexico) female voice - Silvina
-- [ ] Spanish (Mexico) female voice - Yolanda
 - [ ] Spanish (Mexico) male voice - Paco
 - [ ] Spanish (Mexico) male voice - Rafael
-- [ ] Spanish (Mexico) male voice - Victor
-- [ ] Spanish (Peru) male voice - Federico
-- [ ] Spanish (Puerto Rico) female voice - Irene
-- [ ] Spanish (Puerto Rico) male voice - Mario
 - [ ] Spanish (Spain) female voice - Graciela
-- [ ] Spanish (Spain) female voice - Ines
-- [ ] Spanish (Spain) female voice - Paola
 - [ ] Spanish (Spain) female voice - Rosalinda
 - [ ] Spanish (Spain) female voice - Tania
-- [ ] Spanish (Spain) male voice - Carlos
 - [ ] Spanish (Spain) male voice - Javier
 - [ ] Spanish (Spain) male voice - Juan
-- [ ] Spanish (Spain) male voice - Oscar
-- [ ] Spanish (Venezuela) female voice - Macrina
 - [ ] Swahili male voice - Simba
 - [ ] Swedish female voice - Elsa
 - [ ] Swedish female voice - Linnea
@@ -409,6 +390,18 @@ You can view our datasets below or on [this link](https://huggingface.co/dataset
 - [ ] Slovak male voice - Tobias
 - [ ] Slovene male voice - Andrej
 - [ ] Somali female voice - Sagal
+- [ ] Spanish (Argentina) female voice - Lorena
+- [ ] Spanish (Argentina) male voice - Dario
+- [ ] Spanish (Chile) female voice - Karina
+- [ ] Spanish (Colombia) female voice - Catalina
+- [ ] Spanish (Colombia) female voice - Teresa
+- [ ] Spanish (Colombia) male voice - Lorenzo
+- [ ] Spanish (Mexico) female voice - Yolanda
+- [ ] Spanish (Mexico) male voice - Victor
+- [ ] Spanish (Spain) female voice - Ines
+- [ ] Spanish (Spain) female voice - Paola
+- [ ] Spanish (Spain) male voice - Carlos
+- [ ] Spanish (Spain) male voice - Oscar
 - [ ] Thai male voice - Chaisiri
 - [ ] Vietnamese male voice - Phuong
 - [ ] Xhosa female voice - Thandi
@@ -432,6 +425,13 @@ You can view our datasets below or on [this link](https://huggingface.co/dataset
 - [ ] Luganda male voice - Kizza
 - [ ] Malagasy female voice - Lalaina
 - [ ] Shona female voice - Tapuwa
+- [ ] Spanish (Cuba) female voice - Francisca
+- [ ] Spanish (Dominican Republic) male voice - Saul
+- [ ] Spanish (Ecuador) male voice - Andres
+- [ ] Spanish (Peru) male voice - Federico
+- [ ] Spanish (Puerto Rico) female voice - Irene
+- [ ] Spanish (Puerto Rico) male voice - Mario
+- [ ] Spanish (Venezuela) female voice - Macrina
 - [ ] Thai female voice - Saylee
 - [ ] Thai male voice - Arthit
 - [ ] Wolof male voice - Moussa
