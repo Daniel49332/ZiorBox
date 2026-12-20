@@ -8,7 +8,7 @@ You can view our datasets below or on [this link](https://huggingface.co/dataset
 ## The Voices
 |    | Key                   | Language | License | Dataset | Speakers | Phonemizer |
 | -- | --------------------- | -------- | ------- | ------- | -------- | ---------- |
-| 🇺🇸 | [`en_US-evelyn-medium`](https://huggingface.co/DanielBitten/zb-piper-voices/tree/main/en/en_US/evelyn/medium) | English | TBD | [Link](https://github.com/Daniel49332/ZiorBox/releases/download/1.0.0/en-US-Evelyn.zip) | 1 | espeak |
+| 🇺🇸 | [`en_US-evelyn-medium`](https://huggingface.co/DanielBitten/zb-piper-voices/tree/main/en/en_US/evelyn/medium) | English | CC BY 4.0 | [Link](https://github.com/Daniel49332/ZiorBox/releases/download/1.0.0/en-US-Evelyn.zip) | 1 | espeak |
 | 🇸🇪 | [`smj_SE-mahttu-medium`](https://huggingface.co/DanielBitten/zb-piper-voices/tree/main/smj/smj_SE/mahttu/medium) | julevsámegiella (Lule Saami) | CC BY-NC 4.0 | [Link](https://github.com/Daniel49332/ZiorBox/releases/download/1.0.0/smj-SE-Mahttu.zip) | 1 | espeak |
 
 # Voice task list
@@ -100,7 +100,7 @@ You can view our datasets below or on [this link](https://huggingface.co/dataset
 - [ ] English (India) male voice - Sundar
 - [ ] English (India) male voice - Vivaan
 - [ ] English (United States) female voice - Audrey
-- [ ] English (United States) female voice - Evelyn
+- [x] English (United States) female voice - Evelyn
 - [ ] English (United States) female voice - Jasmine
 - [ ] English (United States) female voice - Madison
 - [ ] English (United States) female voice - Vanessa
