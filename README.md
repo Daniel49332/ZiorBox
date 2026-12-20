@@ -138,7 +138,6 @@ You can view our datasets below or on [this link](https://huggingface.co/dataset
 - [ ] German (Germany) male voice - Sebastian
 - [ ] German (Switzerland) male voice - Dieter
 - [ ] Greek female voice - Thalia
-- [ ] Greek male voice - Giorgos
 - [ ] Gujarati female voice - Hiral
 - [ ] Gujarati female voice - Priyanshi
 - [ ] Gujarati male voice - Kiaan
@@ -367,6 +366,7 @@ You can view our datasets below or on [this link](https://huggingface.co/dataset
 - [ ] French (Switzerland) male voice - Pierre
 - [ ] Frisian female voice - Fenna
 - [ ] Frisian male voice - Douwe
+- [ ] Greek male voice - Giorgos
 - [ ] Hebrew male voice - Doron
 - [ ] Hindi female voice - Riya
 - [ ] Hindi male voice - Prahal
