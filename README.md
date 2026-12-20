@@ -284,13 +284,9 @@ You can view our datasets below or on [this link](https://huggingface.co/dataset
 - [ ] Turkish male voice - Enes
 - [ ] Turkish male voice - Mehmet
 - [ ] Ukrainian female voice - Vladislava
-- [ ] Urdu (India) female voice - Sabira
 - [ ] Urdu (India) female voice - Shagufta
 - [ ] Urdu (India) male voice - Hamza
-- [ ] Urdu (India) male voice - Ojas
 - [ ] Urdu (Pakistan) female voice - Yasmeen
-- [ ] Urdu (Pakistan) female voice - Inaya
-- [ ] Urdu (Pakistan) male voice - Ayaan
 - [ ] Vietnamese female voice - Bich
 - [ ] Vietnamese female voice - Huyen
 - [ ] Vietnamese female voice - Linh
@@ -403,6 +399,10 @@ You can view our datasets below or on [this link](https://huggingface.co/dataset
 - [ ] Spanish (Spain) male voice - Carlos
 - [ ] Spanish (Spain) male voice - Oscar
 - [ ] Thai male voice - Chaisiri
+- [ ] Urdu (India) female voice - Sabira
+- [ ] Urdu (India) male voice - Ojas
+- [ ] Urdu (Pakistan) female voice - Inaya
+- [ ] Urdu (Pakistan) male voice - Ayaan
 - [ ] Vietnamese male voice - Phuong
 - [ ] Xhosa female voice - Thandi
 - [ ] Xhosa male voice - Siyabonga
