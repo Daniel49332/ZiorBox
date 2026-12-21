@@ -8,6 +8,8 @@ You can view our datasets below or on [this link](https://huggingface.co/dataset
 ## The Voices
 |    | Key                   | Language | License | Dataset | Speakers | Phonemizer |
 | -- | --------------------- | -------- | ------- | ------- | -------- | ---------- |
+| 🇬🇧 | [`en_GB-layla-low`](https://huggingface.co/DanielBitten/zb-piper-voices/tree/main/en/en_GB/layla/low) | English | CC BY 4.0 | [Link](https://github.com/Daniel49332/ZiorBox/releases/download/1.0.0/en-GB-Layla.zip) | 1 | espeak |
+| 🇬🇧 | [`en_GB-layla-medium`](https://huggingface.co/DanielBitten/zb-piper-voices/tree/main/en/en_GB/layla/medium) | English | CC BY 4.0 | [Link](https://github.com/Daniel49332/ZiorBox/releases/download/1.0.0/en-GB-Layla.zip) | 1 | espeak |
 | 🇺🇸 | [`en_US-evelyn-low`](https://huggingface.co/DanielBitten/zb-piper-voices/tree/main/en/en_US/evelyn/low) | English | CC BY 4.0 | [Link](https://github.com/Daniel49332/ZiorBox/releases/download/1.0.0/en-US-Evelyn.zip) | 1 | espeak |
 | 🇺🇸 | [`en_US-evelyn-medium`](https://huggingface.co/DanielBitten/zb-piper-voices/tree/main/en/en_US/evelyn/medium) | English | CC BY 4.0 | [Link](https://github.com/Daniel49332/ZiorBox/releases/download/1.0.0/en-US-Evelyn.zip) | 1 | espeak |
 | 🇸🇪 | [`smj_SE-mahttu-medium`](https://huggingface.co/DanielBitten/zb-piper-voices/tree/main/smj/smj_SE/mahttu/medium) | julevsámegiella (Lule Saami) | CC BY-NC 4.0 | [Link](https://github.com/Daniel49332/ZiorBox/releases/download/1.0.0/smj-SE-Mahttu.zip) | 1 | espeak |
@@ -87,7 +89,7 @@ You can view our datasets below or on [this link](https://huggingface.co/dataset
 - [ ] English (Australia) male voice - Jayden
 - [ ] English (Australia) male voice - Luke
 - [ ] English (Great Britain) female voice - Bella
-- [ ] English (Great Britain) female voice - Layla
+- [x] English (Great Britain) female voice - Layla
 - [ ] English (Great Britain) female voice - Scarlett
 - [ ] English (Great Britain) female voice - Victoria
 - [ ] English (Great Britain) male voice - Ali
