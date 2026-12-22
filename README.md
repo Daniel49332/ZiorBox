@@ -20,15 +20,15 @@ You can view our datasets below or on [this link](https://huggingface.co/dataset
 - [ ] Albanian male voice - Dardan
 - [ ] Amharic female voice - Genet
 - [ ] Amharic male voice - Mulugeta
-- [ ] Arabic (Gulf, U.A.E.) female voice - Noora
-- [ ] Arabic (Gulf, U.A.E.) male voice - Ismael
-- [ ] Arabic (Standard, Egypt) female voice - Sana
-- [ ] Arabic (Standard, Egypt) male voice - Yusuf
-- [ ] Arabic (Standard, Saudi Arabia) female voice - Aisha
-- [ ] Arabic (Standard, Saudi Arabia) female voice - Mouna
-- [ ] Arabic (Standard, Saudi Arabia) female voice - Salma
-- [ ] Arabic (Standard, Saudi Arabia) male voice - Ahmad
-- [ ] Arabic (Standard, Saudi Arabia) male voice - Jamal
+- [ ] Arabic (U.A.E.) female voice - Noora
+- [ ] Arabic (U.A.E.) male voice - Ismael
+- [ ] Arabic (Egypt) female voice - Sana
+- [ ] Arabic (Egypt) male voice - Yusuf
+- [ ] Arabic (Saudi Arabia) female voice - Aisha
+- [ ] Arabic (Saudi Arabia) female voice - Mouna
+- [ ] Arabic (Saudi Arabia) female voice - Salma
+- [ ] Arabic (Saudi Arabia) male voice - Ahmad
+- [ ] Arabic (Saudi Arabia) male voice - Jamal
 - [ ] Armenian female voice - Lusine
 - [ ] Armenian male voice - Tigran
 - [ ] Assamese male voice - Akash
@@ -299,19 +299,18 @@ You can view our datasets below or on [this link](https://huggingface.co/dataset
 - [ ] Welsh female voice - Lowri
 - [ ] Welsh male voice - Adam
 ## Version 2.0.0 and over
-- [ ] Arabic (Gulf, Bahrain) male voice - Ibrahim
-- [ ] Arabic (Gulf, Kuwait) female voice - Farah
-- [ ] Arabic (Gulf, Oman) female voice - Zeinab
-- [ ] Arabic (Gulf, Qatar) female voice - Ayla
-- [ ] Arabic (Levantine, Jordan) male voice - Omar
-- [ ] Arabic (Levantine, Lebanon) male voice - Bilal
-- [ ] Arabic (Levantine, Palestine) male voice - Abbas
-- [ ] Arabic (Levantine, Syria) female voice - Laila
-- [ ] Arabic (Maghrebi, Algeria) female voice - Amina
-- [ ] Arabic (Maghrebi, Libya) female voice - Maryam
-- [ ] Arabic (Maghrebi, Morocco) male voice - Malik
-- [ ] Arabic (Maghrebi, Tunisia) male voice - Khalid
-- [ ] Arabic (Standard, Saudi Arabia) male voice - Hazem
+- [ ] Arabic (Bahrain) male voice - Ibrahim
+- [ ] Arabic (Kuwait) female voice - Farah
+- [ ] Arabic (Oman) female voice - Zeinab
+- [ ] Arabic (Qatar) female voice - Ayla
+- [ ] Arabic (Jordan) male voice - Omar
+- [ ] Arabic (Palestine) male voice - Abbas
+- [ ] Arabic (Syria) female voice - Laila
+- [ ] Arabic (Algeria) female voice - Amina
+- [ ] Arabic (Libya) female voice - Maryam
+- [ ] Arabic (Morocco) male voice - Malik
+- [ ] Arabic (Tunisia) male voice - Khalid
+- [ ] Arabic (Saudi Arabia) male voice - Hazem
 - [ ] Bulgarian male voice - Kaloyan
 - [ ] Catalan female voice - Aina
 - [ ] Chichewa male voice - Mwayi
@@ -411,8 +410,8 @@ You can view our datasets below or on [this link](https://huggingface.co/dataset
 - [ ] Xhosa female voice - Thandi
 - [ ] Xhosa male voice - Siyabonga
 ## Version 3.0.0 and over
-- [ ] Arabic (Standard, Iraq) female voice - Amal
-- [ ] Arabic (Standard, Sudan) male voice - Tariq
+- [ ] Arabic (Iraq) female voice - Amal
+- [ ] Arabic (Sudan) male voice - Tariq
 - [ ] English (Nigeria) female voice - Ashanti
 - [ ] English (Philippines) female voice - Chloe
 - [ ] English (Philippines) male voice - Gabriel
