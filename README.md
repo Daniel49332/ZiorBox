@@ -8,6 +8,7 @@ You can view our datasets below or on [this link](https://huggingface.co/dataset
 ## The Voices
 |    | Key                   | Language | License | Dataset | Speakers | Phonemizer |
 | -- | --------------------- | -------- | ------- | ------- | -------- | ---------- |
+| 🇬🇧 | [`en_GB-layla-high`](https://huggingface.co/DanielBitten/zb-piper-voices/tree/main/en/en_GB/layla/high) | English | CC BY 4.0 | [Link](https://github.com/Daniel49332/ZiorBox/releases/download/1.0.0/en-GB-Layla.zip) | 1 | espeak |
 | 🇬🇧 | [`en_GB-layla-low`](https://huggingface.co/DanielBitten/zb-piper-voices/tree/main/en/en_GB/layla/low) | English | CC BY 4.0 | [Link](https://github.com/Daniel49332/ZiorBox/releases/download/1.0.0/en-GB-Layla.zip) | 1 | espeak |
 | 🇬🇧 | [`en_GB-layla-medium`](https://huggingface.co/DanielBitten/zb-piper-voices/tree/main/en/en_GB/layla/medium) | English | CC BY 4.0 | [Link](https://github.com/Daniel49332/ZiorBox/releases/download/1.0.0/en-GB-Layla.zip) | 1 | espeak |
 | 🇺🇸 | [`en_US-evelyn-low`](https://huggingface.co/DanielBitten/zb-piper-voices/tree/main/en/en_US/evelyn/low) | English | CC BY 4.0 | [Link](https://github.com/Daniel49332/ZiorBox/releases/download/1.0.0/en-US-Evelyn.zip) | 1 | espeak |
