@@ -307,13 +307,13 @@ You can view our datasets below or on [this link](https://huggingface.co/dataset
 - [ ] Italian male voice - Pietro
 - [ ] Italian male voice - Raffaele
 - [ ] Japanese female voice - Eiko
-- [ ] Japanese female voice - Hina
+- [ ] Japanese female voice - Hanako
 - [ ] Japanese female voice - Koharu
 - [ ] Japanese female voice - Miho
 - [ ] Japanese male voice - Aito
 - [ ] Japanese male voice - Eichi
 - [ ] Japanese male voice - Haruto
-- [ ] Japanese male voice - Yuya
+- [ ] Japanese male voice - Taroo
 - [ ] Javanese female voice - Ayu
 - [ ] Javanese male voice - Bambang
 - [ ] Kannada female voice - Kavya
