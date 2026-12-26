@@ -13,6 +13,8 @@ You can view our datasets below or on [this link](https://huggingface.co/dataset
 | 🇬🇧 | [`en_GB-layla-medium`](https://huggingface.co/DanielBitten/zb-piper-voices/tree/main/en/en_GB/layla/medium) | English | CC BY 4.0 | [Link](https://github.com/Daniel49332/ZiorBox/releases/download/1.0.0/en-GB-Layla.zip) | 1 | espeak |
 | 🇺🇸 | [`en_US-evelyn-low`](https://huggingface.co/DanielBitten/zb-piper-voices/tree/main/en/en_US/evelyn/low) | English | CC BY 4.0 | [Link](https://github.com/Daniel49332/ZiorBox/releases/download/1.0.0/en-US-Evelyn.zip) | 1 | espeak |
 | 🇺🇸 | [`en_US-evelyn-medium`](https://huggingface.co/DanielBitten/zb-piper-voices/tree/main/en/en_US/evelyn/medium) | English | CC BY 4.0 | [Link](https://github.com/Daniel49332/ZiorBox/releases/download/1.0.0/en-US-Evelyn.zip) | 1 | espeak |
+| 🇷🇺 | [`ru_RU-ilya-low`](https://huggingface.co/DanielBitten/zb-piper-voices/tree/main/ru/ru_RU/ilya/low) | Русский (Russian) | TBD | [Link](https://github.com/Daniel49332/ZiorBox/releases/download/1.0.0/ru-RU-Ilya.zip) | 1 | espeak |
+| 🇷🇺 | [`ru_RU-ilya-medium`](https://huggingface.co/DanielBitten/zb-piper-voices/tree/main/ru/ru_RU/ilya/medium) | Русский (Russian) | TBD | [Link](https://github.com/Daniel49332/ZiorBox/releases/download/1.0.0/ru-RU-Ilya.zip) | 1 | espeak |
 | 🇸🇪 | [`smj_SE-mahttu-medium`](https://huggingface.co/DanielBitten/zb-piper-voices/tree/main/smj/smj_SE/mahttu/medium) | julevsámegiella (Lule Saami) | CC BY-NC 4.0 | [Link](https://github.com/Daniel49332/ZiorBox/releases/download/1.0.0/smj-SE-Mahttu.zip) | 1 | espeak |
 
 # Voice task list
@@ -422,7 +424,7 @@ You can view our datasets below or on [this link](https://huggingface.co/dataset
 - [ ] Russian (Russia) female voice - Khristina
 - [ ] Russian (Russia) female voice - Masha
 - [ ] Russian (Russia) male voice - Artyom
-- [ ] Russian (Russia) male voice - Ilya
+- [x] Russian (Russia) male voice - Ilya
 - [ ] Russian (Russia) male voice - Petr
 - [ ] Serbian female voice - Aleksandra
 - [ ] Serbian male voice - Stefan
