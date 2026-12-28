@@ -8,6 +8,8 @@ You can view our datasets below or on [this link](https://huggingface.co/dataset
 ## The Voices
 |    | Key                   | Language | License | Dataset | Speakers | Phonemizer |
 | -- | --------------------- | -------- | ------- | ------- | -------- | ---------- |
+| 🇬🇧 | [`en_GB-ali-low`](https://huggingface.co/DanielBitten/zb-piper-voices/tree/main/en/en_GB/ali/low) | English | CC BY 4.0 | [Link](https://github.com/Daniel49332/ZiorBox/releases/download/1.0.0/en-GB-Ali.zip) | 1 | espeak |
+| 🇬🇧 | [`en_GB-ali-medium`](https://huggingface.co/DanielBitten/zb-piper-voices/tree/main/en/en_GB/ali/medium) | English | CC BY 4.0 | [Link](https://github.com/Daniel49332/ZiorBox/releases/download/1.0.0/en-GB-Ali.zip) | 1 | espeak |
 | 🇬🇧 | [`en_GB-layla-high`](https://huggingface.co/DanielBitten/zb-piper-voices/tree/main/en/en_GB/layla/high) | English | CC BY 4.0 | [Link](https://github.com/Daniel49332/ZiorBox/releases/download/1.0.0/en-GB-Layla.zip) | 1 | espeak |
 | 🇬🇧 | [`en_GB-layla-low`](https://huggingface.co/DanielBitten/zb-piper-voices/tree/main/en/en_GB/layla/low) | English | CC BY 4.0 | [Link](https://github.com/Daniel49332/ZiorBox/releases/download/1.0.0/en-GB-Layla.zip) | 1 | espeak |
 | 🇬🇧 | [`en_GB-layla-medium`](https://huggingface.co/DanielBitten/zb-piper-voices/tree/main/en/en_GB/layla/medium) | English | CC BY 4.0 | [Link](https://github.com/Daniel49332/ZiorBox/releases/download/1.0.0/en-GB-Layla.zip) | 1 | espeak |
@@ -158,7 +160,7 @@ You can view our datasets below or on [this link](https://huggingface.co/dataset
 - [x] English (Great Britain) female voice - Layla
 - [ ] English (Great Britain) female voice - Scarlett
 - [ ] English (Great Britain) female voice - Victoria
-- [ ] English (Great Britain) male voice - Ali
+- [x] English (Great Britain) male voice - Ali
 - [ ] English (Great Britain) male voice - Barnaby
 - [ ] English (Great Britain) male voice - Charlie
 - [ ] English (Great Britain) male voice - Gilbert
