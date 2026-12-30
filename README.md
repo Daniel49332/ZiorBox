@@ -448,11 +448,15 @@ You can view our datasets below or on [this link](https://huggingface.co/dataset
 - [ ] Spanish (Argentina) female voice - Lorena
 - [ ] Spanish (Argentina) male voice - Dario
 - [ ] Spanish (Chile) female voice - Karina
+- [ ] Spanish (Chile) male voice - Diego
 - [ ] Spanish (Colombia) female voice - Catalina
 - [ ] Spanish (Colombia) female voice - Teresa
 - [ ] Spanish (Colombia) male voice - Lorenzo
 - [ ] Spanish (Cuba) female voice - Francisca
+- [ ] Spanish (Cuba) male voice - Tristan
+- [ ] Spanish (Dominican Republic) female voice - Conchita
 - [ ] Spanish (Dominican Republic) male voice - Saul
+- [ ] Spanish (Ecuador) female voice - Lara
 - [ ] Spanish (Ecuador) male voice - Andres
 - [ ] Spanish (Mexico) female voice - Elvira
 - [ ] Spanish (Mexico) female voice - Isabel
@@ -464,6 +468,7 @@ You can view our datasets below or on [this link](https://huggingface.co/dataset
 - [ ] Spanish (Mexico) male voice - Paco
 - [ ] Spanish (Mexico) male voice - Rafael
 - [ ] Spanish (Mexico) male voice - Victor
+- [ ] Spanish (Peru) female voice - Pilar
 - [ ] Spanish (Peru) male voice - Federico
 - [ ] Spanish (Puerto Rico) female voice - Irene
 - [ ] Spanish (Puerto Rico) male voice - Mario
@@ -482,6 +487,7 @@ You can view our datasets below or on [this link](https://huggingface.co/dataset
 - [ ] Spanish (Spain) male voice - Juan
 - [ ] Spanish (Spain) male voice - Oscar
 - [ ] Spanish (Venezuela) female voice - Macrina
+- [ ] Spanish (Venezuela) male voice - Guillermo
 - [ ] Swahili female voice - Jelani
 - [ ] Swahili male voice - Simba
 - [ ] Swedish female voice - Elsa
